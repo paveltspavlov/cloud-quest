@@ -19,13 +19,23 @@ Exam coverage follows the official study guides:
 
 | Realm | Topic | Encounters |
 | --- | --- | ---: |
-| The Cloud Commons | General cloud theory | 24 |
-| The Arcane Grove | General AI theory | 26 |
-| The Azure Citadel | AZ-900 | 42 |
-| The Foundry of Minds | AI-901 | 32 |
-| **Total** |  | **124** |
+| The Cloud Commons | General cloud theory | 26 |
+| The Arcane Grove | General AI theory | 34 |
+| The Azure Citadel | AZ-900 | 64 |
+| The Foundry of Minds | AI-901 | 57 |
+| **Total** |  | **181** |
 
-AI-901 implementation topics (Foundry SDK, agents, Speech, vision, and Content Understanding apps) are kept conceptual and beginner-friendly. Items that are more technical are marked in the encounter.
+AI-901 implementation topics (Foundry SDK, agents, Azure Language, Speech and Voice Live, vision and image generation, Content Understanding, Foundry IQ, and voice agents) are kept beginner-friendly. Items that are more technical are marked in the encounter.
+
+### Content update — 1 December 2026
+
+The four realms were checked against the current study guides and Microsoft Learn learning paths, as published on 1 December 2026:
+
+- **AZ-900:** the three "Introduction to Cloud Infrastructure" paths (cloud concepts; architecture and services; management and governance). This adds encounters for the newer Learn units on sustainability, encryption and Azure Key Vault, cost optimisation (reservations, savings plan, Spot), and AI/ML/IoT/edge services, and for containers, Durable Functions, IaC, Service Health, lock types, and policy initiatives. Distractors were rewritten. Learn notes that the TCO calculator has been retired. Learn still covers the Service Trust Portal, although the study guide no longer lists it.
+- **AI-901:** "AI concepts for developers and technology professionals" and "Get started with AI apps and agents", including the new Foundry IQ and Foundry voice agents modules. Items now cover the Responses API, deployment types and TPM, publishing agents, the Azure Language SDK and MCP server, Voice Live, GPT-Image and Sora video jobs, Content Understanding analyzers, Foundry IQ knowledge bases, and voice-agent turn detection.
+- **General realms:** Responsible AI links now point to the Learn unit, not the Azure Machine Learning docs page. New encounters cover multicloud, sustainability, CNNs, vision transformers, the speech recognition pipeline, RAG chunking and vector search, multi-agent systems, conversation history, and OCR.
+
+Encounter IDs were kept wherever a skill was rewritten, so saved progress still applies. The service worker cache name was bumped to `cloud-quest-v3`, so returning visitors get the new content. `build_data.py` now also prints a soft lint, which is only a warning. It reports answer-position spread and cases where the correct option is much longer than the others.
 
 ## How to run it locally
 

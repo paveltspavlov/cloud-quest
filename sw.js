@@ -1,5 +1,5 @@
 /* Cloud Quest service worker — caches the app shell for offline use. */
-const CACHE = "cloud-quest-v2";
+const CACHE = "cloud-quest-v3";
 const ASSETS = [
   "./",
   "./index.html",
