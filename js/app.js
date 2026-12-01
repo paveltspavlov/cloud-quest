@@ -15,6 +15,8 @@
   function realmById(id) { return realms().find((r) => r.id === id); }
   function encounters(id) { return (window.CloudQuestData.encounters[id] || []); }
   function encounterById(rid, id) { return encounters(rid).find((e) => e.id === id); }
+  function concepts(rid) { const c = window.CloudQuestData.concepts || {}; return rid ? c[rid] || null : c; }
+  function sectionsOf(rid) { const r = realmById(rid); return (r && r.sections) || []; }
   function classById(id) { return meta().classes.find((c) => c.id === id); }
 
   function levelFor(xp) {
@@ -84,6 +86,7 @@
     if (parts[0] === "map") return { name: "map" };
     if (parts[0] === "journal") return { name: "journal" };
     if (parts[0] === "about") return { name: "about" };
+    if (parts[0] === "codex") return { name: "codex", realmId: parts[1] || null, sectionId: parts[2] || null };
     if (parts[0] === "realm" && parts[1]) return { name: "realm", realmId: parts[1] };
     if (parts[0] === "quest" && parts[1] && parts[2]) return { name: "quest", realmId: parts[1], encounterId: parts[2] };
     return { name: "home" };
@@ -125,7 +128,7 @@
     const path = location.hash || "#/";
     $$(".site-nav a[data-nav]").forEach((a) => {
       const href = a.getAttribute("href");
-      const on = href === path || (href === "#/map" && path.startsWith("#/realm")) || (href === "#/map" && path.startsWith("#/quest"));
+      const on = href === path || (href === "#/map" && path.startsWith("#/realm")) || (href === "#/map" && path.startsWith("#/quest")) || (href === "#/codex" && path.startsWith("#/codex"));
       if (on) a.setAttribute("aria-current", "page");
       else a.removeAttribute("aria-current");
     });
@@ -352,6 +355,7 @@
       const r = realmById(cont.realmId);
       actions.append(el("a", { class: "btn-primary", href: "#/quest/" + cont.realmId + "/" + cont.encounterId, text: "Continue: " + (r ? r.short : "next encounter") }));
     }
+    actions.append(el("a", { class: "btn-secondary", href: "#/codex", text: "Codex: study notes" }));
     actions.append(el("a", { class: "btn-secondary", href: "#/journal", text: "Journal" }));
     wrap.append(actions, renderQuestMap());
     return wrap;
@@ -377,11 +381,40 @@
     const next = firstOpenInRealm(rid);
     const actions = el("div", { class: "actions" });
     if (next) actions.append(el("a", { class: "btn-primary", href: "#/quest/" + rid + "/" + next.id, text: st.attempted ? "Continue this realm" : "Begin this realm" }));
+    if (concepts(rid)) actions.append(el("a", { class: "btn-secondary", href: "#/codex/" + rid, text: "Study notes" }));
     if (r.guide) actions.append(el("a", { class: "btn-secondary", href: r.guide, target: "_blank", rel: "noopener noreferrer", text: "Official study guide" }));
     wrap.append(actions);
 
-    const list = el("ol", { class: "encounter-list" });
-    encounters(rid).forEach((e, i) => {
+    const all = encounters(rid);
+    const secs = sectionsOf(rid);
+    if (!secs.length) {
+      wrap.append(encounterList(rid, all, 0));
+      return wrap;
+    }
+    let offset = 0;
+    secs.forEach((s) => {
+      const items = all.filter((e) => e.section === s.id);
+      if (!items.length) return;
+      const done = items.filter((e) => { const p = progressFor(e.id); return p && p.correct; }).length;
+      const block = el("section", { class: "section-block", "aria-labelledby": "sec-" + s.id });
+      block.append(
+        el("div", { class: "section-head" },
+          el("h2", { id: "sec-" + s.id, text: s.name }),
+          el("p", { class: "muted tiny", text: (s.weight ? "Exam weight " + s.weight + " · " : "") + items.length + " encounters · " + done + " correct" }),
+          concepts(rid) ? el("a", { class: "tiny", href: "#/codex/" + rid + "/" + s.id, text: "Read the notes for this section" }) : null
+        ),
+        encounterList(rid, items, offset)
+      );
+      offset += items.length;
+      wrap.append(block);
+    });
+    return wrap;
+  }
+
+  function encounterList(rid, items, offset) {
+    const list = el("ol", { class: "encounter-list", start: String(offset + 1) });
+    items.forEach((e, j) => {
+      const i = offset + j;
       const p = progressFor(e.id);
       const dot = el("span", { class: "status-dot" + (p && p.correct ? " ok" : p && p.attempts ? " bad" : ""), "aria-hidden": "true" });
       let status = "Not started";
@@ -399,7 +432,127 @@
       );
       list.append(li);
     });
-    wrap.append(list);
+    return list;
+  }
+
+  function sectionName(rid, sid) {
+    const s = sectionsOf(rid).find((x) => x.id === sid);
+    return s ? s.name : sid;
+  }
+
+  function learnLink(learn, label) {
+    return el("a", { href: learn.url, target: "_blank", rel: "noopener noreferrer", text: label || learn.title });
+  }
+
+  function renderCodex(rid, sid) {
+    if (!rid) return renderCodexHome();
+    const r = realmById(rid);
+    const c = concepts(rid);
+    if (!r || !c) return notFound();
+    if (sid) return renderCodexSection(r, c, sid);
+    const wrap = el("div", { class: "wrap codex" });
+    wrap.append(
+      el("nav", { class: "crumb", "aria-label": "Breadcrumb" },
+        el("a", { href: "#/codex", text: "Codex" }),
+        document.createTextNode(" / "),
+        el("span", { text: r.name })
+      ),
+      el("p", { class: "kicker", text: (r.exam ? r.exam + " · " : "") + "Study notes" }),
+      el("h1", { text: c.overview.title })
+    );
+    c.overview.summary.forEach((para) => wrap.append(el("p", { class: "lede", text: para })));
+    if (c.overview.tips && c.overview.tips.length) {
+      const tips = el("ul", { class: "codex-tips" });
+      c.overview.tips.forEach((t) => tips.append(el("li", { text: t })));
+      wrap.append(el("div", { class: "notice" }, el("p", { class: "kicker", text: "Before you start" }), tips));
+    }
+    wrap.append(el("p", { class: "tiny" }, "Source: ", learnLink(c.overview.learn)));
+    const grid = el("div", { class: "codex-grid" });
+    sectionsOf(rid).forEach((s) => {
+      const sc = c.sections[s.id];
+      if (!sc) return;
+      grid.append(
+        el("a", { class: "codex-card", href: "#/codex/" + rid + "/" + s.id },
+          el("p", { class: "kicker", text: s.weight ? "Exam weight " + s.weight : s.count + " encounters" }),
+          el("h2", { text: s.name }),
+          el("p", { class: "muted", text: sc.summary }),
+          el("p", { class: "tiny", text: sc.topics.length + " topics · " + s.count + " encounters" })
+        )
+      );
+    });
+    wrap.append(grid);
+    const actions = el("div", { class: "actions" });
+    actions.append(el("a", { class: "btn-primary", href: "#/realm/" + rid, text: "Practise in " + r.short }));
+    if (r.guide) actions.append(el("a", { class: "btn-secondary", href: r.guide, target: "_blank", rel: "noopener noreferrer", text: "Official study guide" }));
+    wrap.append(actions);
+    return wrap;
+  }
+
+  function renderCodexHome() {
+    const wrap = el("div", { class: "wrap codex" });
+    wrap.append(
+      el("p", { class: "kicker", text: "The Codex" }),
+      el("h1", { text: "Study notes for every realm" }),
+      el("p", { class: "lede", text: "Short, original summaries of what each section covers, with a link to the Microsoft Learn unit that teaches it. Read a section, then practise its encounters." }),
+      el("p", { class: "muted tiny", text: "Unofficial notes written for study. They paraphrase Microsoft Learn and are not exam questions." })
+    );
+    const grid = el("div", { class: "codex-grid" });
+    realms().forEach((r) => {
+      const c = concepts(r.id);
+      if (!c) return;
+      const topics = Object.values(c.sections).reduce((n, s) => n + s.topics.length, 0);
+      grid.append(
+        el("a", { class: "codex-card accent-" + r.accent, href: "#/codex/" + r.id },
+          el("p", { class: "kicker", text: r.exam || "Open theory" }),
+          el("h2", { text: r.name }),
+          el("p", { class: "muted", text: c.overview.title }),
+          el("p", { class: "tiny", text: sectionsOf(r.id).length + " sections · " + topics + " topics" })
+        )
+      );
+    });
+    wrap.append(grid);
+    return wrap;
+  }
+
+  function renderCodexSection(r, c, sid) {
+    const rid = r.id;
+    const sc = c.sections[sid];
+    const s = sectionsOf(rid).find((x) => x.id === sid);
+    if (!sc || !s) return notFound();
+    const wrap = el("div", { class: "wrap codex" });
+    wrap.append(
+      el("nav", { class: "crumb", "aria-label": "Breadcrumb" },
+        el("a", { href: "#/codex", text: "Codex" }),
+        document.createTextNode(" / "),
+        el("a", { href: "#/codex/" + rid, text: r.short }),
+        document.createTextNode(" / "),
+        el("span", { text: s.name })
+      ),
+      el("p", { class: "kicker", text: (r.exam ? r.exam + " · " : "") + (s.weight ? "Exam weight " + s.weight : "Study notes") }),
+      el("h1", { text: s.name }),
+      el("p", { class: "lede", text: sc.summary })
+    );
+    if (sc.learn) wrap.append(el("p", { class: "tiny" }, "Learning path: ", learnLink(sc.learn)));
+    sc.topics.forEach((t, i) => {
+      const art = el("article", { class: "card codex-topic", "aria-labelledby": "topic-" + i });
+      const ul = el("ul", {});
+      t.points.forEach((p) => ul.append(el("li", { text: p })));
+      art.append(
+        el("h2", { id: "topic-" + i, text: t.title }),
+        ul,
+        el("p", { class: "tiny" }, "Read on Microsoft Learn: ", learnLink(t.learn))
+      );
+      wrap.append(art);
+    });
+    const items = encounters(rid).filter((e) => e.section === sid);
+    const next = items.find((e) => { const p = progressFor(e.id); return !(p && p.correct); }) || items[0];
+    const secs = sectionsOf(rid);
+    const k = secs.findIndex((x) => x.id === sid);
+    const actions = el("div", { class: "actions" });
+    if (next) actions.append(el("a", { class: "btn-primary", href: "#/quest/" + rid + "/" + next.id, text: "Practise this section (" + items.length + ")" }));
+    if (k > 0) actions.append(el("a", { class: "btn-secondary", href: "#/codex/" + rid + "/" + secs[k - 1].id, text: "Previous section" }));
+    if (k < secs.length - 1) actions.append(el("a", { class: "btn-secondary", href: "#/codex/" + rid + "/" + secs[k + 1].id, text: "Next section" }));
+    wrap.append(actions);
     return wrap;
   }
 
@@ -439,6 +592,9 @@
     const resultHost = el("div", { id: "result-host" });
     card.append(resultHost);
     wrap.append(card);
+    if (e.section && concepts(rid)) {
+      wrap.append(el("p", { class: "tiny codex-hint" }, "Study notes: ", el("a", { href: "#/codex/" + rid + "/" + e.section, text: sectionName(rid, e.section) })));
+    }
 
     if (ui.submitted && ui.encounterId === e.id) {
       submit.disabled = true;
@@ -1060,8 +1216,10 @@
       el("p", { class: "lede", text: "A static, self-hostable learning app for beginners and for public workshops such as Pleven AI Days. It runs in the browser, works offline after the first load, and never sends your progress to a server." }),
       el("div", { class: "disclaimer" },
         el("p", { text: "Cloud Quest is unofficial and is not affiliated with, endorsed by, or sponsored by Microsoft. Microsoft, Azure, Microsoft Foundry, Microsoft Entra, and the names of Microsoft exams and services are trademarks of their respective owners." }),
-        el("p", { text: "Questions and explanations are original practice material written for study. They are not copied from Microsoft Learn, official practice assessments, or third-party question banks, and they are not a dump of any exam." })
+        el("p", { text: "Questions, explanations, and Codex notes are original practice material written for study. They are not copied from Microsoft Learn, official practice assessments, or third-party question banks, and they are not a dump of any exam." })
       ),
+      el("h2", { text: "The Codex" }),
+      el("p", {}, "Each realm has short study notes, grouped by the sections of its study guide (or by topic for the theory realms), with links to the Microsoft Learn units they summarise. ", el("a", { href: "#/codex", text: "Open the Codex" }), document.createTextNode(".")),
       el("h2", { text: "What the realms cover" }),
       el("ul", {},
         el("li", { text: "The Cloud Commons — general cloud theory: service types, shared responsibility, cost models, and the usual benefits of the cloud." }),
@@ -1120,6 +1278,7 @@
     else if (route.name === "about") view = renderAbout();
     else if (route.name === "realm") view = renderRealm(route.realmId);
     else if (route.name === "quest") view = renderQuest(route.realmId, route.encounterId);
+    else if (route.name === "codex") view = renderCodex(route.realmId, route.sectionId);
     else view = renderHome();
     app.innerHTML = "";
     app.append(view);

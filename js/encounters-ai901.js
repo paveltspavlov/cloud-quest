@@ -33,7 +33,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
     },
     "flavor": "The Foundry of Minds only keeps tools that can be examined, not just admired.",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-02",
@@ -66,7 +67,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-03",
@@ -99,7 +101,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-04",
@@ -132,7 +135,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-05",
@@ -157,7 +161,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-06",
@@ -190,7 +195,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-33",
@@ -266,7 +272,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-34",
@@ -299,7 +306,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-07",
@@ -337,7 +345,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/3-language-models"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-35",
@@ -370,7 +379,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/introduction-language/4-semantic-models"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-08",
@@ -428,7 +438,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-generative-ai-and-agents/2-generative-ai-models"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-36",
@@ -470,7 +481,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-generative-ai-and-agents/2-generative-ai-models"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-09",
@@ -503,7 +515,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-generative-ai-and-agents/2-generative-ai-models"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-37",
@@ -536,7 +549,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-generative-ai-and-agents/2-generative-ai-models"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-38",
@@ -585,7 +599,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-generative-ai-and-agents/3-using-generative-ai-models"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-10",
@@ -661,7 +676,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/2-generative-ai"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-11",
@@ -719,7 +735,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-text-analysis-azure/2-azure-language"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-39",
@@ -752,7 +769,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/introduction-language/3-statistical-techniques"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-12",
@@ -810,7 +828,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/introduction-ai-speech/3-speech-recognition"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-40",
@@ -843,7 +862,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-speech-azure/2-speech-recognition"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-13",
@@ -892,7 +912,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/introduction-computer-vision/2-overview"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-41",
@@ -925,7 +946,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/introduction-computer-vision/5a-generate-images"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-14",
@@ -963,7 +985,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/introduction-information-extraction/4-form-extraction"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-31",
@@ -996,7 +1019,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/rag-fundamentals/2-understand-rag"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-42",
@@ -1029,7 +1053,627 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/rag-fundamentals/5-evaluate-rag"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "concepts"
+  },
+  {
+    "id": "fy-30",
+    "title": "AI-901 is not AI-900",
+    "skill": "Exam focus and audience",
+    "type": "mc",
+    "prompt": "How does Exam AI-901 differ most clearly from the retired Exam AI-900?",
+    "options": [
+      {
+        "id": "a",
+        "text": "AI-901 drops AI concepts and responsible AI entirely and tests only Python syntax for calling Azure APIs"
+      },
+      {
+        "id": "b",
+        "text": "AI-901 keeps AI concepts and responsible AI (40-45%) and gives most weight (55-60%) to implementing solutions with Microsoft Foundry, expecting basic Python and familiarity with Azure resources"
+      },
+      {
+        "id": "c",
+        "text": "AI-901 focuses on training custom models with Azure Machine Learning designer and automated ML"
+      },
+      {
+        "id": "d",
+        "text": "AI-901 is identical to AI-900 under a new number, with the same conceptual workload domains and no coding"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The AI-901 study guide (skills as of 15 April 2026) has two domains: identify AI concepts and capabilities, and implement AI solutions with Foundry. Topics from the older exam, such as the Azure Machine Learning designer and automated ML, are not in the AI-901 skills list.",
+    "learn": {
+      "title": "AI-901 study guide (skills as of 15 April 2026)",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-901"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "concepts"
+  },
+  {
+    "id": "fy-83",
+    "title": "The hiring sieve",
+    "skill": "Describe considerations for fairness in an AI solution",
+    "type": "scenario",
+    "prompt": "A CV-screening model is trained on ten years of past hiring decisions, and most past hires came from one demographic group. What does the fairness principle call for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deploy it as it is, because historical decisions show what a good candidate looks like"
+      },
+      {
+        "id": "b",
+        "text": "Check the training data for bias and test whether outcomes differ unfairly across groups"
+      },
+      {
+        "id": "c",
+        "text": "Hide the model's scores from recruiters, so nobody can see which candidates were rejected"
+      },
+      {
+        "id": "d",
+        "text": "Raise the model's temperature, so its choices become more varied for each applicant"
+      }
+    ],
+    "answer": "b",
+    "explanation": "People choose and collect training data, so it can carry unconscious bias that leads a model to discriminate. Fairness means reducing bias in the training data and testing whether outcomes differ unfairly between groups, so decisions rest on relevant criteria rather than demographic factors.",
+    "learn": {
+      "title": "Introduction to AI concepts: Responsible AI",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "concepts"
+  },
+  {
+    "id": "fy-84",
+    "title": "When the model isn't sure",
+    "skill": "Describe considerations for reliability and safety in an AI solution",
+    "type": "mc",
+    "prompt": "A warehouse system uses AI to decide whether an automated arm should pick up an item. Which design best reflects the reliability and safety principle?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Act on every prediction, because a trained model's top prediction is always the correct one"
+      },
+      {
+        "id": "b",
+        "text": "Act after a fixed delay, because waiting a moment makes any prediction more trustworthy"
+      },
+      {
+        "id": "c",
+        "text": "Act on whichever object is largest, because the model's confidence scores are not useful"
+      },
+      {
+        "id": "d",
+        "text": "Act only when the model's confidence is above a set threshold, and otherwise take no action"
+      }
+    ],
+    "answer": "d",
+    "explanation": "AI systems rest on probabilistic models and aren't infallible, so the application has to manage the risk of a wrong prediction. A robot arm can treat the prediction's probability as a confidence measure and act only above a threshold. Other safe designs send uncertain cases to a person.",
+    "learn": {
+      "title": "Introduction to AI concepts: Responsible AI",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "concepts"
+  },
+  {
+    "id": "fy-85",
+    "title": "What the model might reveal",
+    "skill": "Describe considerations for privacy and security in an AI solution",
+    "type": "mc",
+    "prompt": "A health chatbot's model was trained on patient records. Which safeguard falls under the privacy and security principle?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Training data stays secure, and the model can't be used to reveal private details"
+      },
+      {
+        "id": "b",
+        "text": "Every user must be told that they are talking to an AI system before the conversation begins"
+      },
+      {
+        "id": "c",
+        "text": "The system must also work for people who rely on captions, screen readers, or other aids"
+      },
+      {
+        "id": "d",
+        "text": "A named team must own the system's outcomes and apply a governance framework to its work"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Models are often trained on data that includes personal information, so developers must keep that data secure and make sure the trained model can't be used to leak private personal or organisational details. Disclosing AI use is transparency, supporting captions and screen readers is inclusiveness, and owning outcomes under a governance framework is accountability.",
+    "learn": {
+      "title": "Introduction to AI concepts: Responsible AI",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "concepts"
+  },
+  {
+    "id": "fy-86",
+    "title": "A kiosk for every customer",
+    "skill": "Describe considerations for inclusiveness in an AI solution",
+    "type": "scenario",
+    "prompt": "A city launches an AI help kiosk that only accepts spoken English and shows answers only as speech. Which change best supports inclusiveness?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Make the spoken voice louder, so that more people nearby can hear each reply"
+      },
+      {
+        "id": "b",
+        "text": "Record every conversation, so that staff can review the kiosk's answers later"
+      },
+      {
+        "id": "c",
+        "text": "Offer text input and captions as well as speech, in more languages"
+      },
+      {
+        "id": "d",
+        "text": "Add a notice that the kiosk uses AI, so users know what is answering them"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Inclusiveness means everyone should be able to benefit from AI, so a solution shouldn't shut some users out. Adding text input, captions, and more languages lets people with hearing impairments or other needs use the kiosk. Telling users that AI is involved supports transparency rather than inclusiveness.",
+    "learn": {
+      "title": "Introduction to AI concepts: Responsible AI",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "concepts"
+  },
+  {
+    "id": "fy-87",
+    "title": "Honest about the limits",
+    "skill": "Describe considerations for transparency in an AI solution",
+    "type": "mc",
+    "prompt": "A lender uses AI to help assess loan applications. Which action best supports transparency?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Publish every applicant's training record, so outsiders can check each decision for themselves"
+      },
+      {
+        "id": "b",
+        "text": "Disclose the use of AI and describe its training data, without confidential details"
+      },
+      {
+        "id": "c",
+        "text": "Keep the use of AI private, so that applicants judge the decisions only by their outcomes"
+      },
+      {
+        "id": "d",
+        "text": "Make the model larger, so that its reasoning becomes too complex to need any explanation"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Transparency means helping people understand how a system works and where its limits are, because AI can otherwise seem like magic. A lender can disclose that AI is used and describe the kind of data it was trained on, without revealing anything confidential. Publishing applicants' personal data would break the privacy principle.",
+    "learn": {
+      "title": "Introduction to AI concepts: Responsible AI",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "concepts"
+  },
+  {
+    "id": "fy-88",
+    "title": "Only looking backwards",
+    "skill": "Describe how generative AI models work",
+    "type": "mc",
+    "prompt": "When a transformer's decoder is trained to predict the next token, which tokens can its attention consider?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only the tokens that come before the token it is predicting"
+      },
+      {
+        "id": "b",
+        "text": "Every token in the sequence, including the ones after it"
+      },
+      {
+        "id": "c",
+        "text": "Only the single token that sits right before the gap"
+      },
+      {
+        "id": "d",
+        "text": "Only tokens that were removed as stop words in advance"
+      }
+    ],
+    "answer": "a",
+    "explanation": "The decoder uses attention too, but its context is limited to the tokens before the one being predicted. During training, later tokens are masked so the model learns to predict each next token only from what comes before it. When generating, the predicted token is appended and the process repeats.",
+    "learn": {
+      "title": "Large language models (LLMs)",
+      "url": "https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/3-language-models"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "concepts"
+  },
+  {
+    "id": "fy-89",
+    "title": "Where in the line?",
+    "skill": "Describe how generative AI models work",
+    "type": "mc",
+    "prompt": "Why are token vectors fed into a transformer together with a positional encoding?",
+    "options": [
+      {
+        "id": "a",
+        "text": "So the model can store the full training text inside each vector, ready to copy out later"
+      },
+      {
+        "id": "b",
+        "text": "So every token gets the same vector values, which lets attention treat all tokens equally"
+      },
+      {
+        "id": "c",
+        "text": "So the model knows where each token sits, because word order affects meaning"
+      },
+      {
+        "id": "d",
+        "text": "So the model can skip the attention layers for tokens that appear early in the prompt"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Token vectors start with random values and pass through the transformer with a positional encoding that shows where each token sits in the sequence. Order matters, because the same tokens in a different order can mean something different. Attention then learns how surrounding tokens influence each token, producing embeddings with contextual meaning.",
+    "learn": {
+      "title": "Large language models (LLMs)",
+      "url": "https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/3-language-models"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "concepts"
+  },
+  {
+    "id": "fy-90",
+    "title": "Big brain or small one?",
+    "skill": "Identify an appropriate AI model, based on capabilities",
+    "type": "scenario",
+    "prompt": "A team needs a model for one focused task, classifying support tickets into a few categories, and wants to keep costs low. How do LLMs and SLMs compare for this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SLMs can only generate images, so a ticket classifier must use an LLM whatever its budget or scope"
+      },
+      {
+        "id": "b",
+        "text": "LLMs are always cheaper to run, because their larger number of variables makes each call faster"
+      },
+      {
+        "id": "c",
+        "text": "Both are identical except for their names, so model size makes no difference to cost or ability"
+      },
+      {
+        "id": "d",
+        "text": "SLMs tend to suit focused tasks at lower cost; LLMs generalise well but cost more to use"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Large and small language models differ in how much data they were trained on and how many parameters they have. LLMs are powerful and generalise well, but cost more to train and run. SLMs often do well in narrower, focused scenarios such as a ticket classifier, at lower cost.",
+    "learn": {
+      "title": "Introduction to AI concepts: Generative AI and agents",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/2-generative-ai"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "concepts"
+  },
+  {
+    "id": "fy-91",
+    "title": "Brain, job description, and hands",
+    "skill": "Identify scenarios for common AI workloads, including generative and agentic AI, text analysis, speech, computer vision, and information extraction",
+    "type": "match",
+    "prompt": "Match each element of an AI agent with its role.",
+    "options": {
+      "left": [
+        {
+          "id": "llm",
+          "text": "Language model"
+        },
+        {
+          "id": "inst",
+          "text": "Instructions"
+        },
+        {
+          "id": "know",
+          "text": "Knowledge tools"
+        },
+        {
+          "id": "act",
+          "text": "Action tools"
+        }
+      ],
+      "right": [
+        {
+          "id": "r1",
+          "text": "Perform tasks, such as sending emails or updating calendars"
+        },
+        {
+          "id": "r2",
+          "text": "The agent's 'brain', for understanding language and reasoning"
+        },
+        {
+          "id": "r3",
+          "text": "Give access to information, such as search engines or databases"
+        },
+        {
+          "id": "r4",
+          "text": "A system prompt that works as the agent's job description"
+        }
+      ]
+    },
+    "answer": {
+      "llm": "r2",
+      "inst": "r4",
+      "know": "r3",
+      "act": "r1"
+    },
+    "explanation": "An agent is a generative AI app that reasons, uses tools to automate tasks, and responds to context. It combines a language model (the brain), instructions (a system prompt that acts as its job description), and tools. Knowledge tools fetch information, and action tools carry out tasks.",
+    "learn": {
+      "title": "Introduction to AI concepts: Generative AI and agents",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/2-generative-ai"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "concepts"
+  },
+  {
+    "id": "fy-92",
+    "title": "Picked, not written",
+    "skill": "Describe common text analysis techniques, including keyword extraction, entity detection, sentiment analysis, and summarization",
+    "type": "mc",
+    "prompt": "A summariser uses TextRank to score sentences by how similar they are to other important sentences, then returns the top-scoring ones. What kind of summarisation is this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abstractive: the model writes brand-new sentences that paraphrase the main points it found"
+      },
+      {
+        "id": "b",
+        "text": "Extractive: the summary is a subset of the original sentences, and no new text is written"
+      },
+      {
+        "id": "c",
+        "text": "Sentiment-based: sentences with the strongest positive or negative opinions are kept first"
+      },
+      {
+        "id": "d",
+        "text": "Translation-based: the text is translated into another language, which shortens it naturally"
+      }
+    ],
+    "answer": "b",
+    "explanation": "TextRank is an unsupervised, graph-based algorithm, similar to PageRank, in which sentences are nodes scored by their similarity to other sentences. Choosing the highest-ranked sentences is extractive summarisation, because no new text is generated. Abstractive summarisation, made possible by newer semantic models, generates new wording. TextRank can also be applied to words for keyword extraction.",
+    "learn": {
+      "title": "Statistical text analysis",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-language/3-statistical-techniques"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "concepts"
+  },
+  {
+    "id": "fy-93",
+    "title": "Chopped or looked up?",
+    "skill": "Describe common text analysis techniques, including keyword extraction, entity detection, sentiment analysis, and summarization",
+    "type": "mc",
+    "prompt": "How does lemmatization differ from stemming when you prepare text for analysis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lemmatization removes common words such as 'the', while stemming joins words together into phrases"
+      },
+      {
+        "id": "b",
+        "text": "Lemmatization converts text to lowercase, while stemming removes punctuation from all of the tokens"
+      },
+      {
+        "id": "c",
+        "text": "Lemmatization uses rules and vocabulary to return a real base word; stemming cuts endings"
+      },
+      {
+        "id": "d",
+        "text": "Lemmatization counts how often each word appears, while stemming weights rare words above common ones"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Both reduce words to a base form, so that related forms are counted together. Stemming simply cuts off word endings, while lemmatization uses linguistic rules and vocabulary so the result is a valid word (a lemma). Removing words such as 'the' is stop-word removal, grouping word sequences is n-gram extraction, and weighting rare words is TF-IDF.",
+    "learn": {
+      "title": "Tokenization",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-language/2-how-it-works"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "concepts"
+  },
+  {
+    "id": "fy-94",
+    "title": "Their, there, or they're?",
+    "skill": "Identify features and capabilities of speech recognition and speech synthesis",
+    "type": "mc",
+    "prompt": "The acoustic model hears the same sounds for 'their' and 'there'. Which stage of speech recognition picks the right word?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The language model, using vocabulary, grammar, and word patterns"
+      },
+      {
+        "id": "b",
+        "text": "The audio capture stage, which samples the sound at a higher rate"
+      },
+      {
+        "id": "c",
+        "text": "The MFCC feature step, which keeps only the loudest frequencies"
+      },
+      {
+        "id": "d",
+        "text": "The neural vocoder, which turns the mel-spectrogram into audio"
+      }
+    ],
+    "answer": "a",
+    "explanation": "The acoustic model predicts phonemes from audio features such as MFCCs, but words that sound identical share the same phonemes. The language model resolves this with knowledge of vocabulary, grammar, and common word sequences, and decoding, often with beam search, finds the transcription that fits both. A neural vocoder belongs to speech synthesis, not recognition.",
+    "learn": {
+      "title": "Speech recognition concepts",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-ai-speech/3-speech-recognition"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "concepts"
+  },
+  {
+    "id": "fy-95",
+    "title": "The flat, robotic voice",
+    "skill": "Identify features and capabilities of speech recognition and speech synthesis",
+    "type": "mc",
+    "prompt": "Synthesised speech pronounces every word correctly but sounds flat and robotic. Which stage of speech synthesis is the most likely cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Text normalization, which expands numbers and symbols into words"
+      },
+      {
+        "id": "b",
+        "text": "Grapheme-to-phoneme conversion, which maps letters to sounds"
+      },
+      {
+        "id": "c",
+        "text": "Audio capture, which samples the speaker's voice at 16 kHz"
+      },
+      {
+        "id": "d",
+        "text": "Prosody generation, which sets the pitch, timing, and stress"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Speech synthesis runs in four stages: text normalisation, linguistic analysis (including grapheme-to-phoneme conversion), prosody generation, and waveform generation with a neural vocoder. Correct words with a robotic delivery point to flat, monotone prosody rather than to wrong phonemes. Audio capture belongs to speech recognition, not synthesis.",
+    "learn": {
+      "title": "Speech synthesis concepts",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-ai-speech/4-speech-synthesis"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "concepts"
+  },
+  {
+    "id": "fy-96",
+    "title": "Numbers in, numbers out",
+    "skill": "Identify features and capabilities of speech recognition and speech synthesis",
+    "type": "match",
+    "prompt": "Match each processing step with what it does.",
+    "options": {
+      "left": [
+        {
+          "id": "tn",
+          "text": "Text normalization (speech synthesis)"
+        },
+        {
+          "id": "itn",
+          "text": "Inverse text normalization (speech recognition)"
+        },
+        {
+          "id": "g2p",
+          "text": "Grapheme-to-phoneme conversion"
+        }
+      ],
+      "right": [
+        {
+          "id": "r1",
+          "text": "Maps written letters to the sounds used to pronounce them"
+        },
+        {
+          "id": "r2",
+          "text": "Expands '$25.50' into words before the text is spoken"
+        },
+        {
+          "id": "r3",
+          "text": "Turns spoken words such as 'three p m' into '3 PM' in a transcript"
+        }
+      ]
+    },
+    "answer": {
+      "tn": "r2",
+      "itn": "r3",
+      "g2p": "r1"
+    },
+    "explanation": "In speech synthesis, text normalization expands abbreviations, numbers, and symbols into spoken forms, and linguistic analysis uses grapheme-to-phoneme conversion to map letters to phonemes. In speech recognition, post-processing includes inverse text normalization, which converts spoken forms back into written ones, along with punctuation restoration.",
+    "learn": {
+      "title": "Speech synthesis concepts",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-ai-speech/4-speech-synthesis"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "concepts"
+  },
+  {
+    "id": "fy-97",
+    "title": "Two vocabularies combined",
+    "skill": "Identify features and capabilities of computer vision and image-generation models",
+    "type": "mc",
+    "prompt": "A model can describe a photo in words and answer questions about what it shows. What makes this link between images and text possible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The model first turns each image into speech, then transcribes the speech, so it only ever handles text"
+      },
+      {
+        "id": "b",
+        "text": "A vision transformer learns visual features, and captioned training images link them to language"
+      },
+      {
+        "id": "c",
+        "text": "The model keeps a database of labelled photos and returns the caption of the closest matching picture"
+      },
+      {
+        "id": "d",
+        "text": "The model counts pixel colours in each image and maps the most common colour to a word in a fixed list"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Vision transformers split an image into patches and use attention to learn contextual relationships between them, creating a visual vocabulary, much as language transformers create a linguistic one. When training data includes images with text descriptions, a multimodal model learns to relate visual features to language, which enables tasks such as describing an image or answering questions about it.",
+    "learn": {
+      "title": "Vision transformers and multimodal models",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-computer-vision/5-modern-vision-models"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "concepts"
+  },
+  {
+    "id": "fy-98",
+    "title": "Same date, many spellings",
+    "skill": "Identify techniques to extract information from text, images, audio, and videos",
+    "type": "scenario",
+    "prompt": "Fields extracted from forms show dates as '03/04/2026', '4 March 2026', and '2026-03-04', and amounts use both commas and points as the decimal separator. Which step in the extraction pipeline deals with this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Optical character recognition, which reads the page again until every date looks the same"
+      },
+      {
+        "id": "b",
+        "text": "Template-based detection, which rejects any form whose dates don't match the first template"
+      },
+      {
+        "id": "c",
+        "text": "Data normalization and standardization, before the values are mapped to the target schema"
+      },
+      {
+        "id": "d",
+        "text": "Confidence scoring, which removes every value with a score below the highest one in the form"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Field extraction includes a normalisation and standardisation step that puts dates, decimals, and letter case into one consistent format, followed by schema mapping that fits the values to downstream structures such as database columns. Confidence scores at OCR, pattern, and field level then help decide which values need validation or review.",
+    "learn": {
+      "title": "Field extraction and mapping",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-information-extraction/4-form-extraction"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "concepts"
   },
   {
     "id": "fy-29",
@@ -1087,7 +1731,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-ai-in-azure/4-microsoft-foundry"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-43",
@@ -1120,7 +1765,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-ai-in-azure/3-develop-ai-apps"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-16",
@@ -1158,7 +1804,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-ai-in-azure/4-microsoft-foundry"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-15",
@@ -1194,7 +1841,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/6-writing-prompts"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-44",
@@ -1236,7 +1884,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/6-writing-prompts"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-17",
@@ -1269,7 +1918,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-generative-ai-and-agents/3-using-generative-ai-models"
     },
     "flavor": "",
-    "technical": true
+    "technical": true,
+    "section": "foundry"
   },
   {
     "id": "fy-18",
@@ -1310,7 +1960,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-generative-ai-and-agents/4-creating-an-agent"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-45",
@@ -1359,7 +2010,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-generative-ai-and-agents/4-creating-an-agent"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-46",
@@ -1392,7 +2044,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-generative-ai-and-agents/4-creating-an-agent"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-19",
@@ -1425,7 +2078,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-generative-ai-and-agents/4-creating-an-agent"
     },
     "flavor": "",
-    "technical": true
+    "technical": true,
+    "section": "foundry"
   },
   {
     "id": "fy-20",
@@ -1458,7 +2112,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-text-analysis-azure/3-language-sdk"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-47",
@@ -1491,7 +2146,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-text-analysis-azure/3-language-sdk"
     },
     "flavor": "",
-    "technical": true
+    "technical": true,
+    "section": "foundry"
   },
   {
     "id": "fy-48",
@@ -1524,7 +2180,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-text-analysis-azure/4-language-mcp"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-21",
@@ -1557,7 +2214,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-speech-azure/4-voice-live"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-22",
@@ -1615,7 +2273,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-speech-azure/2-speech-recognition"
     },
     "flavor": "",
-    "technical": true
+    "technical": true,
+    "section": "foundry"
   },
   {
     "id": "fy-49",
@@ -1648,7 +2307,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-speech-azure/3-speech-synthesis"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-23",
@@ -1684,7 +2344,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-vision-azure/2-vision-enabled-models"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-24",
@@ -1717,7 +2378,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-vision-azure/3-image-generation"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-50",
@@ -1750,7 +2412,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-vision-azure/4-video-generation"
     },
     "flavor": "",
-    "technical": true
+    "technical": true,
+    "section": "foundry"
   },
   {
     "id": "fy-25",
@@ -1799,7 +2462,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-vision-azure/2-vision-enabled-models"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-26",
@@ -1832,7 +2496,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-information-extraction/2-documents"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-52",
@@ -1865,7 +2530,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-information-extraction/2-documents"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-27",
@@ -1923,7 +2589,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-information-extraction/3-audio-video"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-28",
@@ -1956,7 +2623,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-information-extraction/2-documents"
     },
     "flavor": "",
-    "technical": true
+    "technical": true,
+    "section": "foundry"
   },
   {
     "id": "fy-53",
@@ -1989,7 +2657,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-iq/2-explore-foundry-iq"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-54",
@@ -2026,7 +2695,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-iq/3-knowledge-bases"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-55",
@@ -2059,7 +2729,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-iq/4-connect-agents"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-56",
@@ -2092,7 +2763,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-voice-agents/4-test-improve-voice-agent"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-57",
@@ -2125,7 +2797,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-voice-agents/3-configure-voice-agent"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-58",
@@ -2158,40 +2831,8 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-voice-agents/3-configure-voice-agent"
     },
     "flavor": "",
-    "technical": false
-  },
-  {
-    "id": "fy-30",
-    "title": "AI-901 is not AI-900",
-    "skill": "Exam focus and audience",
-    "type": "mc",
-    "prompt": "How does Exam AI-901 differ most clearly from the retired Exam AI-900?",
-    "options": [
-      {
-        "id": "a",
-        "text": "AI-901 drops AI concepts and responsible AI entirely and tests only Python syntax for calling Azure APIs"
-      },
-      {
-        "id": "b",
-        "text": "AI-901 keeps AI concepts and responsible AI (40-45%) and gives most weight (55-60%) to implementing solutions with Microsoft Foundry, expecting basic Python and familiarity with Azure resources"
-      },
-      {
-        "id": "c",
-        "text": "AI-901 focuses on training custom models with Azure Machine Learning designer and automated ML"
-      },
-      {
-        "id": "d",
-        "text": "AI-901 is identical to AI-900 under a new number, with the same conceptual workload domains and no coding"
-      }
-    ],
-    "answer": "b",
-    "explanation": "The AI-901 study guide (skills as of 15 April 2026) has two domains: identify AI concepts and capabilities, and implement AI solutions with Foundry. Topics from the older exam, such as the Azure Machine Learning designer and automated ML, are not in the AI-901 skills list.",
-    "learn": {
-      "title": "AI-901 study guide (skills as of 15 April 2026)",
-      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-901"
-    },
-    "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
   },
   {
     "id": "fy-32",
@@ -2233,6 +2874,890 @@ window.CloudQuestData.encounters["ai901"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-iq/4-connect-agents"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-59",
+    "title": "Where the bill is tied",
+    "skill": "Deploy a model and interact with it in the Foundry portal",
+    "type": "match",
+    "prompt": "Match each level of Azure's organisation with its role.",
+    "options": {
+      "left": [
+        {
+          "id": "tenant",
+          "text": "Tenant"
+        },
+        {
+          "id": "sub",
+          "text": "Subscription"
+        },
+        {
+          "id": "rg",
+          "text": "Resource group"
+        },
+        {
+          "id": "res",
+          "text": "Resource"
+        }
+      ],
+      "right": [
+        {
+          "id": "r1",
+          "text": "A folder of related items managed together, with its own permissions and policies"
+        },
+        {
+          "id": "r2",
+          "text": "An individual service you create, such as a storage account or a Foundry resource"
+        },
+        {
+          "id": "r3",
+          "text": "The organisation's home base and identity, holding users, groups, and policies"
+        },
+        {
+          "id": "r4",
+          "text": "A billing container that links usage to payment and sets cost and quota limits"
+        }
+      ]
+    },
+    "answer": {
+      "tenant": "r3",
+      "sub": "r4",
+      "rg": "r1",
+      "res": "r2"
+    },
+    "explanation": "Azure is organised as tenant, then subscription, then resource group, then resource. A tenant is the organisation's identity home in Microsoft's cloud. One tenant can hold many subscriptions, each a billing container with its own limits on cost, quotas, and access. Resource groups hold related resources, and a resource is any individual service, such as a Foundry resource.",
+    "learn": {
+      "title": "Understand Azure",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-ai-in-azure/2-what-is-azure"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-60",
+    "title": "Which side is the server?",
+    "skill": "Deploy a model and interact with it in the Foundry portal",
+    "type": "mc",
+    "prompt": "A chat app sends a user's prompt to a model in Microsoft Foundry and shows the reply. In client-server terms, what is the server?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The chat app that the user types prompts into"
+      },
+      {
+        "id": "b",
+        "text": "The model deployment that answers the requests"
+      },
+      {
+        "id": "c",
+        "text": "The .env file that holds the endpoint settings"
+      },
+      {
+        "id": "d",
+        "text": "The browser tab that displays the Foundry portal"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A client application sends requests and gets results back from a model hosted on the server, or back end. In Foundry, that server is your model deployment, and the chat app is the client. Foundry itself is a platform as a service (PaaS) for building, deploying, and managing AI apps and agents.",
+    "learn": {
+      "title": "Microsoft Foundry for AI",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-ai-in-azure/4-microsoft-foundry"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-61",
+    "title": "What deploying sets in motion",
+    "skill": "Deploy a model and interact with it in the Foundry portal",
+    "type": "multi",
+    "prompt": "A developer deploys a model from the Foundry catalog. Which of these does the deployment itself do? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compute resources are allocated to run the model"
+      },
+      {
+        "id": "b",
+        "text": "An endpoint is created to call the model securely"
+      },
+      {
+        "id": "c",
+        "text": "The model is retrained on your project's own files"
+      },
+      {
+        "id": "d",
+        "text": "A copy of the model is downloaded to every client"
+      },
+      {
+        "id": "e",
+        "text": "Monitoring of usage, latency, errors, and cost begins"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "e"
+    ],
+    "explanation": "Deploying a model allocates compute (CPUs or GPUs, memory, networking, and scaling rules), creates an API endpoint, fixes configuration such as the model version and safety settings, and starts monitoring and logging. It doesn't retrain the model, and clients call the endpoint rather than downloading a copy.",
+    "learn": {
+      "title": "Generative AI models in Foundry",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-generative-ai-and-agents/2-generative-ai-models"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-62",
+    "title": "Sold by Azure, or from the community?",
+    "skill": "Deploy a model and interact with it in the Foundry portal",
+    "type": "scenario",
+    "prompt": "A regulated team wants a catalog model with enterprise-grade SLAs, preconfigured security, and tight Azure integration. Which group of models in the Foundry catalog fits that need best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Partner and community models, because open-source models always carry the strongest SLAs"
+      },
+      {
+        "id": "b",
+        "text": "Any model at all, because each catalog model has the same SLA once it has been deployed"
+      },
+      {
+        "id": "c",
+        "text": "Only models the team fine-tunes itself, because catalog models never include an SLA"
+      },
+      {
+        "id": "d",
+        "text": "Models sold directly by Azure, hosted by Microsoft under the Microsoft Product Terms"
+      }
+    ],
+    "answer": "d",
+    "explanation": "The Foundry catalog has two broad groups. Models sold directly by Azure are hosted by Microsoft under the Microsoft Product Terms, and come with enterprise-grade SLAs, ready-made security settings, and alignment with compliance needs. Partner and community models widen the choice for experimentation and specialised tasks. Some models are also limited by region and quota.",
+    "learn": {
+      "title": "Generative AI models in Foundry",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-generative-ai-and-agents/2-generative-ai-models"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-63",
+    "title": "Not every model, everywhere",
+    "skill": "Deploy a model and interact with it in the Foundry portal",
+    "type": "tf",
+    "prompt": "Some models in the Foundry model catalog can only be deployed in certain regions, and deployments are subject to quota limits.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "answer": "true",
+    "explanation": "True. Some models are only offered in certain regions, and deployments are bound by quota. Deployment-level quotas, such as a tokens-per-minute allocation, also cap how much work a deployment can do before requests are throttled.",
+    "learn": {
+      "title": "Generative AI models in Foundry",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-generative-ai-and-agents/2-generative-ai-models"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-64",
+    "title": "The name that didn't match",
+    "skill": "Build a lightweight application that includes text analysis",
+    "type": "scenario",
+    "prompt": "A text analysis app loads settings with load_dotenv(). The .env file defines LANGUAGE_KEY, but the code calls os.getenv(\"API_KEY\"), and the client fails because the key is missing. What is the fix?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use the same variable name in both places, because each key in .env must match the name the code asks for"
+      },
+      {
+        "id": "b",
+        "text": "Move the key into the prompt text, because the Language service reads keys from the analysed text itself"
+      },
+      {
+        "id": "c",
+        "text": "Rename the .env file to .json, because load_dotenv() only reads JSON configuration files at runtime"
+      },
+      {
+        "id": "d",
+        "text": "Switch to temperature 0, because a lower temperature makes the client find environment variables"
+      }
+    ],
+    "answer": "a",
+    "explanation": "python-dotenv loads the .env file, and os.getenv() then reads each value by name, so the name in .env must match the name in the code exactly or the value is missing at runtime. In production, keep secrets in Azure Key Vault and read them with a managed identity rather than shipping a .env file.",
+    "learn": {
+      "title": "Create a client application that analyzes text",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-text-analysis-azure/3-language-sdk"
+    },
+    "flavor": "",
+    "technical": true,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-65",
+    "title": "What language was that?",
+    "skill": "Build a lightweight application that includes text analysis",
+    "type": "mc",
+    "prompt": "A support inbox receives messages in many languages, and each one must be routed to the right regional team before anything else happens. Which Azure Language result does the app need for each message?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A translated copy of the text, with the original language name kept in a separate field"
+      },
+      {
+        "id": "b",
+        "text": "A sentiment label for each message, plus the language that the model was trained in"
+      },
+      {
+        "id": "c",
+        "text": "The language it found, its two-letter ISO 639-1 code, and a confidence score from 0 to 1"
+      },
+      {
+        "id": "d",
+        "text": "A list of the personal details found in the text, together with a redacted version"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Language detection takes a batch of text and, for each item, returns the language it found, its ISO 639-1 code, and a 0-to-1 confidence score, which is exactly what routing needs. Translation, sentiment, and PII redaction are separate features. Prebuilt Language features give predictable, structured output, unlike the freer and more variable replies of a general-purpose model.",
+    "learn": {
+      "title": "Create a client application that analyzes text",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-text-analysis-azure/3-language-sdk"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-66",
+    "title": "No second resource needed",
+    "skill": "Build a lightweight application that includes text analysis",
+    "type": "tf",
+    "prompt": "Before a Foundry agent can use the Azure Language MCP server, you must create a separate Azure Language resource and connect the agent to it.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "answer": "false",
+    "explanation": "False. A Foundry resource already includes access to the Language tools, so no separate Azure Language resource is needed for the Azure Language MCP server. In the playground you add Azure Language in Foundry Tools as a tool, and the connection uses your Foundry resource name.",
+    "learn": {
+      "title": "Use Azure Language with an agent",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-text-analysis-azure/4-language-mcp"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-67",
+    "title": "Who asks and who answers",
+    "skill": "Build a lightweight application that includes text analysis",
+    "type": "match",
+    "prompt": "Match each part of the Model Context Protocol (MCP) picture with its role.",
+    "options": {
+      "left": [
+        {
+          "id": "client",
+          "text": "MCP client"
+        },
+        {
+          "id": "server",
+          "text": "MCP server"
+        },
+        {
+          "id": "lang",
+          "text": "Azure Language MCP server"
+        }
+      ],
+      "right": [
+        {
+          "id": "r1",
+          "text": "A managed service that exposes Azure Language features, such as entity recognition and PII detection, as tools"
+        },
+        {
+          "id": "r2",
+          "text": "The agent, or the app hosting it, that discovers the available tools and sends requests"
+        },
+        {
+          "id": "r3",
+          "text": "Any service that exposes tools, data, or actions and returns a structured result"
+        }
+      ]
+    },
+    "answer": {
+      "client": "r2",
+      "server": "r3",
+      "lang": "r1"
+    },
+    "explanation": "MCP is an open standard for how agents connect to tools and data, a bit like a universal adapter. The client is the agent, or the host application. The server exposes tools, data, or actions and returns structured results. The Azure Language MCP server is a managed MCP server for Azure Language, so the agent doesn't call the REST API directly or manage tokens in its code.",
+    "learn": {
+      "title": "Use Azure Language with an agent",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-text-analysis-azure/4-language-mcp"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-68",
+    "title": "No promise of when",
+    "skill": "Build a lightweight application by using Azure Speech in Foundry Tools",
+    "type": "mc",
+    "prompt": "A developer submits a batch transcription job and wants the app to block on the call until the transcript comes back. Why is that a poor design?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Batch jobs can only read audio that is streamed from a microphone, never stored files"
+      },
+      {
+        "id": "b",
+        "text": "Batch transcription returns the speech as synthesised audio rather than as text"
+      },
+      {
+        "id": "c",
+        "text": "Jobs are scheduled on a best-effort basis, so there's no estimate of when one starts"
+      },
+      {
+        "id": "d",
+        "text": "Each batch job must first be approved by an administrator in the Azure portal"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Batch transcription works on stored audio that you point to with a SAS URI, and it is meant to run asynchronously. Jobs are scheduled on a best-effort basis: most start within a few minutes, but there's no guaranteed time for a job to begin running, so the app should submit the job and check back for results. Real-time transcription is the option for live microphone or stream input.",
+    "learn": {
+      "title": "Speech recognition in Azure Speech",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-speech-azure/2-speech-recognition"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-69",
+    "title": "Captions while you speak",
+    "skill": "Build a lightweight application by using Azure Speech in Foundry Tools",
+    "type": "mc",
+    "prompt": "A presenter wants captions to appear on screen while they are still speaking during a live demo. Which Azure Speech approach fits, and how does the audio reach the service?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Batch transcription: upload the recording after the demo with a SAS URI, then wait"
+      },
+      {
+        "id": "b",
+        "text": "Speech synthesis: send the slide notes to a neural voice that reads them aloud live"
+      },
+      {
+        "id": "c",
+        "text": "Key phrase extraction: analyse the slide notes so the main points show as captions"
+      },
+      {
+        "id": "d",
+        "text": "Real-time transcription: the app streams microphone audio and gets text back as it goes"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Real-time speech to text suits presentations, demos, and any live speaker: the app listens to a microphone (or another audio input), streams the audio to Azure Speech, and receives transcribed text as it is recognised. For long input, the app uses continuous recognition with event handlers rather than a single request. Batch transcription is for stored recordings and runs asynchronously, and speech synthesis goes the other way, from text to audio.",
+    "learn": {
+      "title": "Speech recognition in Azure Speech",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-speech-azure/2-speech-recognition"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-70",
+    "title": "Speech settings inside the agent",
+    "skill": "Respond to spoken prompts by using a deployed multimodal model",
+    "type": "mc",
+    "prompt": "A team turns on Voice mode for an existing Foundry agent, instead of configuring speech in its own app code. What does it gain?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The agent no longer needs a deployed model, because Voice mode answers from recorded phrases"
+      },
+      {
+        "id": "b",
+        "text": "The agent switches to batch transcription, so callers receive their answers by email later on"
+      },
+      {
+        "id": "c",
+        "text": "Voice Live settings live in the agent definition, so the client needs less code"
+      },
+      {
+        "id": "d",
+        "text": "The agent's instructions are deleted, because a voice agent takes its rules from the caller"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Turning on Voice mode builds Azure Speech Voice Live into the agent definition. The speech settings then travel with the agent, so a client app needs much less speech code of its own. A custom Python client can still connect, using the azure-ai-voicelive package with helpers such as pyaudio, python-dotenv, and azure-identity.",
+    "learn": {
+      "title": "Creating a speech-capable agent",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-speech-azure/4-voice-live"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-71",
+    "title": "Lighter and quicker brushes",
+    "skill": "Create new visual outputs by using generative models",
+    "type": "scenario",
+    "prompt": "An app creates many quick draft thumbnails, and lower latency and cost matter more than the highest image fidelity. Which Foundry model is the best fit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sora 2, which produces short clips that can be cut into still thumbnails"
+      },
+      {
+        "id": "b",
+        "text": "GPT-Image-1-Mini, a lighter, more cost-efficient version of GPT-Image-1"
+      },
+      {
+        "id": "c",
+        "text": "GPT-4.1-nano, which describes images in text and returns them as pictures"
+      },
+      {
+        "id": "d",
+        "text": "prebuilt-imageSearch, which generates images from Content Understanding"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The GPT-Image-1 family is the usual starting point for image generation, with GPT-Image-1.5 for the best quality and editing. GPT-Image-1-Mini handles the same core tasks but is tuned for lower latency and cost, which suits high-volume drafts. Third-party image models, such as the FLUX family from Black Forest Labs, are also in Foundry.",
+    "learn": {
+      "title": "Image generation models",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-vision-azure/3-image-generation"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-72",
+    "title": "Pictures inside JSON",
+    "skill": "Build a lightweight application that includes vision capabilities",
+    "type": "mc",
+    "prompt": "An app asks a Foundry model for an image through the Responses API's image_generation tool. Why does the image come back as base64 text that the app must decode before saving it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Base64 compresses the image, so the response downloads faster than a PNG file would"
+      },
+      {
+        "id": "b",
+        "text": "Base64 encrypts the image, so that only a client holding the project key can view it"
+      },
+      {
+        "id": "c",
+        "text": "Base64 is a vector format, so the picture can be resized later without losing detail"
+      },
+      {
+        "id": "d",
+        "text": "API replies are JSON text, so the binary image is encoded as ASCII to travel inside it"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Images are binary data, but JSON and URLs carry only text. Base64 converts binary bytes into plain ASCII so the picture can be embedded in the API response; the app decodes it back to bytes and writes a PNG file. Base64 makes data larger rather than smaller, and it is an encoding, not encryption.",
+    "learn": {
+      "title": "Image generation models",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-vision-azure/3-image-generation"
+    },
+    "flavor": "",
+    "technical": true,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-73",
+    "title": "What Sora can start from",
+    "skill": "Create new visual outputs by using generative models",
+    "type": "multi",
+    "prompt": "A team has a written brief, a product photo, and last month's launch video. Which of these could Sora 2 use as the starting point for a new clip? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The sales spreadsheet behind the launch"
+      },
+      {
+        "id": "b",
+        "text": "The written brief, used as a text prompt"
+      },
+      {
+        "id": "c",
+        "text": "A JSON schema from Content Understanding"
+      },
+      {
+        "id": "d",
+        "text": "The product photo, animated into a clip"
+      },
+      {
+        "id": "e",
+        "text": "Last month's launch video, to remix it"
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "e"
+    ],
+    "explanation": "Sora 2 can generate video from text, from an image, or from an existing video (a remix), and it can add generated audio. A spreadsheet or an extraction schema isn't a creative input for it. Video generation runs as an asynchronous job that typically takes a few minutes, so the app polls for completion before downloading the result.",
+    "learn": {
+      "title": "Video generation models",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-vision-azure/4-video-generation"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-74",
+    "title": "Same field, different labels",
+    "skill": "Extract information from documents and forms by using Azure Content Understanding in Foundry Tools",
+    "type": "scenario",
+    "prompt": "Invoices from three suppliers label the same value 'Invoice No.', 'Invoice #', or nothing at all. The Content Understanding schema has one field, InvoiceNumber. What should the team expect?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Map all three to InvoiceNumber, because schemas are applied by meaning, not just by matching labels"
+      },
+      {
+        "id": "b",
+        "text": "Extract only the supplier whose label matches exactly, and leave InvoiceNumber empty for the others"
+      },
+      {
+        "id": "c",
+        "text": "Create three separate fields automatically, one for each label, because a schema can't merge them"
+      },
+      {
+        "id": "d",
+        "text": "Reject the unlabelled invoice, because a field can only be found when a printed label sits beside it"
+      }
+    ],
+    "answer": "a",
+    "explanation": "A Content Understanding schema lists the fields you want and their structure, including nested fields. Schemas are applied by meaning, so 'Invoice No.', 'Invoice #', or an unlabelled number can all map to InvoiceNumber when the analyzer judges they are the same concept. Results come back as JSON with fields, values, and confidence scores.",
+    "learn": {
+      "title": "Extract information from documents",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-information-extraction/2-documents"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-75",
+    "title": "Counting the room",
+    "skill": "Extract information from images by using Content Understanding",
+    "type": "mc",
+    "prompt": "A facilities team wants each conference-room camera image turned into data: the location, the in-person and remote attendee counts, and the total. What should it define for Content Understanding?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A system prompt for an image model, so it draws a new picture of the meeting room"
+      },
+      {
+        "id": "b",
+        "text": "A knowledge base in Foundry IQ, so an agent can count attendees using a web search"
+      },
+      {
+        "id": "c",
+        "text": "A schema listing those fields, so the analyzer returns each one as structured data"
+      },
+      {
+        "id": "d",
+        "text": "A batch transcription job, so the camera image is converted into text with a SAS URI"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Content Understanding extracts whatever the schema asks for. For a conference-room camera image, a schema of location, in-person attendees, remote attendees, and total attendees returns those values as structured data. For a video of the same meeting, the schema could add attendance over time, who spoke, a summary, and assigned actions.",
+    "learn": {
+      "title": "Extract information from audio and video",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-information-extraction/3-audio-video"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-76",
+    "title": "The voicemail, without listening",
+    "skill": "Extract information from audio and video by using Content Understanding",
+    "type": "mc",
+    "prompt": "A manager wants each voicemail turned into the caller's name, a short summary, requested actions, and a callback number, without listening to every message. Which approach fits?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Send each file to speech synthesis, then read the returned audio back to the manager"
+      },
+      {
+        "id": "b",
+        "text": "Apply an audio analyzer with a schema of those fields, then use the JSON results"
+      },
+      {
+        "id": "c",
+        "text": "Run language detection on each recording, then use the ISO code as the message summary"
+      },
+      {
+        "id": "d",
+        "text": "Use an image-generation model to draw each call, then extract its text with OCR later"
+      }
+    ],
+    "answer": "b",
+    "explanation": "For audio, you define a schema of the insights you need, such as caller, summary, requested actions, callback number, and other contact details, and Content Understanding returns them from each recording as JSON for downstream processing. The prebuilt audio analyzer can also return a transcript. You can try it in the Foundry portal before automating it in code.",
+    "learn": {
+      "title": "Extract information from audio and video",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-information-extraction/3-audio-video"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-77",
+    "title": "Where knowledge can come from",
+    "skill": "Create and test a single-agent solution in the Foundry portal",
+    "type": "multi",
+    "prompt": "A company keeps policies in SharePoint, manuals in Blob Storage, analytics data in OneLake, and support tickets in an existing Azure AI Search index. Its call centre also has calls in progress. Which could feed a Foundry IQ knowledge base? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The existing Azure AI Search index of tickets"
+      },
+      {
+        "id": "b",
+        "text": "The product manuals stored in Blob Storage"
+      },
+      {
+        "id": "c",
+        "text": "The calls happening live in the call centre"
+      },
+      {
+        "id": "d",
+        "text": "The policy documents held in SharePoint"
+      },
+      {
+        "id": "e",
+        "text": "The analytics data that sits in OneLake"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "explanation": "Foundry IQ knowledge bases can draw on existing Azure AI Search indexes, documents in Azure Blob Storage, SharePoint content, data in OneLake, and public web content, and the supported list grows over time. A live phone call isn't stored content an agent can retrieve from. When choosing sources, ask where the trusted copy of the data lives, how fresh it must be, and which permissions apply.",
+    "learn": {
+      "title": "Foundry IQ knowledge bases",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-iq/3-knowledge-bases"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-78",
+    "title": "Letting the project read the index",
+    "skill": "Create and test a single-agent solution in the Foundry portal",
+    "type": "scenario",
+    "prompt": "A Foundry IQ resource is set up on Azure AI Search, but retrieval fails when the team tests the agent in the playground. Which access step is most likely missing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give every user the Owner role on the subscription, so the agent can read any index in the tenant"
+      },
+      {
+        "id": "b",
+        "text": "Store the search admin key in the agent's instructions, so the model can send it with each query"
+      },
+      {
+        "id": "c",
+        "text": "Put a Delete lock on the Azure AI Search resource, so the index can't be removed during testing"
+      },
+      {
+        "id": "d",
+        "text": "Give the project's managed identity the Search Index Data Reader role on the search service"
+      }
+    ],
+    "answer": "d",
+    "explanation": "The Foundry project reaches the search service through its managed identity, so that identity needs the Search Index Data Reader role on the Azure AI Search resource before the agent can retrieve knowledge. Broad Owner rights are far more than it needs, a lock doesn't grant access, and keys or other secrets never belong in prompts or instructions.",
+    "learn": {
+      "title": "What is Foundry IQ?",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-iq/2-explore-foundry-iq"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-79",
+    "title": "Two checks, not one",
+    "skill": "Create and test a single-agent solution in the Foundry portal",
+    "type": "mc",
+    "prompt": "An agent connected to a Foundry IQ knowledge base gave a wrong answer. What is the best way to find out what went wrong?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Check retrieval and the response separately: the evidence first, then the answer and citations"
+      },
+      {
+        "id": "b",
+        "text": "Raise the temperature and ask again, because a more creative response usually corrects a wrong retrieval"
+      },
+      {
+        "id": "c",
+        "text": "Judge only the final wording, because whatever was retrieved never affects how grounded the answer is"
+      },
+      {
+        "id": "d",
+        "text": "Delete the knowledge base and rebuild it, because one wrong answer shows the index is entirely corrupt"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Evaluate retrieval and the response separately. First ask whether Foundry IQ returned relevant, current, and authorised evidence. Then ask whether the agent's answer is grounded in that evidence, relevant, complete, and correctly cited. Good test sets also include questions the knowledge base can't answer and text that tries to override instructions.",
+    "learn": {
+      "title": "Connect an agent to Foundry IQ",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-iq/4-connect-agents"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-80",
+    "title": "No switching the mode later",
+    "skill": "Respond to spoken prompts by using a deployed multimodal model",
+    "type": "tf",
+    "prompt": "You can take an existing text-based Foundry agent and change its interaction mode to Voice later in its settings.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "answer": "false",
+    "explanation": "False. An agent created for text can't be switched to voice afterwards. A voice agent is created with its Interaction mode set to Voice from the start, along with a name and a goal. Whether voice agents are available also depends on your project, subscription, and region.",
+    "learn": {
+      "title": "Explore and create a voice agent",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-voice-agents/2-explore-create-voice-agent"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-81",
+    "title": "Five parts of a voice agent's brief",
+    "skill": "Create effective system and user prompts for generative AI models",
+    "type": "match",
+    "prompt": "Match each section of a Foundry voice agent's default instructions with what it covers.",
+    "options": {
+      "left": [
+        {
+          "id": "pers",
+          "text": "Personality"
+        },
+        {
+          "id": "env",
+          "text": "Environment"
+        },
+        {
+          "id": "tone",
+          "text": "Tone"
+        },
+        {
+          "id": "guard",
+          "text": "Guardrails"
+        }
+      ],
+      "right": [
+        {
+          "id": "r1",
+          "text": "Speaking style and turn-taking, such as short replies and stopping when interrupted"
+        },
+        {
+          "id": "r2",
+          "text": "Limits on accuracy, safety, and actions, such as not inventing facts"
+        },
+        {
+          "id": "r3",
+          "text": "The assistant's identity and character"
+        },
+        {
+          "id": "r4",
+          "text": "The spoken setting, what is known about the caller, and details to confirm"
+        }
+      ]
+    },
+    "answer": {
+      "pers": "r3",
+      "env": "r4",
+      "tone": "r1",
+      "guard": "r2"
+    },
+    "explanation": "The default instructions have five sections: Personality (who the assistant is), Environment (the spoken setting, what is known about the caller, language preferences, and details to confirm), Tone (speaking style and turn-taking), Goal (the purpose and flow of the conversation), and Guardrails (limits on accuracy, safety, and actions, including handing callers to a person).",
+    "learn": {
+      "title": "Configure a voice agent for a scenario",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-voice-agents/3-configure-voice-agent"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
+  },
+  {
+    "id": "fy-82",
+    "title": "Change one dial at a time",
+    "skill": "Respond to spoken prompts by using a deployed multimodal model",
+    "type": "mc",
+    "prompt": "A team is tuning a voice agent and wants to know which change actually improved it. How should it run its tests?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Change every setting at once, so the best combination shows up after a single round of calls"
+      },
+      {
+        "id": "b",
+        "text": "Test only in the transcript view, because a speech-to-speech model's audio adds nothing to review"
+      },
+      {
+        "id": "c",
+        "text": "Change one setting at a time, rerun the same tests, and note which agent version was tested"
+      },
+      {
+        "id": "d",
+        "text": "Avoid saving between tests, because each save deletes the earlier versions of the voice agent"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Change one setting between comparisons and rerun the same test cases, so any difference has a single cause. Each save creates a new agent version and the playground uses the latest saved settings, so recording the version links each result to its change. With a native speech-to-speech model the transcript is a separate output, so it can't judge the spoken interaction on its own.",
+    "learn": {
+      "title": "Test and improve a voice agent",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-voice-agents/4-test-improve-voice-agent"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "foundry"
   }
 ];

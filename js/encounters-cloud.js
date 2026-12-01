@@ -11,7 +11,7 @@ window.CloudQuestData.encounters["cloud"] = [
     "options": [
       {
         "id": "a",
-        "text": "Buying servers once, installing them in your own building, and running them yourself for their full lifetime"
+        "text": "Buying servers once, installing them in your own building, and then running them yourself for their full lifetime"
       },
       {
         "id": "b",
@@ -33,7 +33,8 @@ window.CloudQuestData.encounters["cloud"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/"
     },
     "flavor": "A trader in the Commons asks for a plain definition, not a slogan.",
-    "technical": false
+    "technical": false,
+    "section": "basics"
   },
   {
     "id": "cloud-02",
@@ -66,7 +67,8 @@ window.CloudQuestData.encounters["cloud"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "basics"
   },
   {
     "id": "cloud-03",
@@ -91,7 +93,8 @@ window.CloudQuestData.encounters["cloud"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "basics"
   },
   {
     "id": "cloud-04",
@@ -140,7 +143,8 @@ window.CloudQuestData.encounters["cloud"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "basics"
   },
   {
     "id": "cloud-05",
@@ -151,7 +155,7 @@ window.CloudQuestData.encounters["cloud"] = [
     "options": [
       {
         "id": "a",
-        "text": "Public cloud, because all government data must be public"
+        "text": "Public cloud, because the provider then handles the security of every layer"
       },
       {
         "id": "b",
@@ -159,11 +163,11 @@ window.CloudQuestData.encounters["cloud"] = [
       },
       {
         "id": "c",
-        "text": "Hybrid cloud is the only legal option in every country"
+        "text": "Hybrid cloud, because sensitive data can never leave its own building"
       },
       {
         "id": "d",
-        "text": "Serverless, because serverless never uses servers"
+        "text": "Multicloud, because each agency should spread data across providers"
       }
     ],
     "answer": "b",
@@ -173,7 +177,8 @@ window.CloudQuestData.encounters["cloud"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/"
     },
     "flavor": "A town records office has a legal duty to keep certain files off shared public infrastructure.",
-    "technical": false
+    "technical": false,
+    "section": "basics"
   },
   {
     "id": "cloud-06",
@@ -184,11 +189,11 @@ window.CloudQuestData.encounters["cloud"] = [
     "options": [
       {
         "id": "a",
-        "text": "Public cloud only, because part of the work is on the internet"
+        "text": "Public cloud only, because every workload can move to the cloud at once"
       },
       {
         "id": "b",
-        "text": "Private cloud only, because medical data is involved"
+        "text": "Private cloud only, because medical records must never use public services"
       },
       {
         "id": "c",
@@ -196,7 +201,7 @@ window.CloudQuestData.encounters["cloud"] = [
       },
       {
         "id": "d",
-        "text": "A mainframe, because that is the only way to combine two systems"
+        "text": "Multicloud, because the systems are spread across two or more public cloud providers"
       }
     ],
     "answer": "c",
@@ -206,7 +211,220 @@ window.CloudQuestData.encounters["cloud"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "basics"
+  },
+  {
+    "id": "cloud-19",
+    "title": "What 'serverless' really means",
+    "skill": "Describe serverless",
+    "type": "mc",
+    "prompt": "What is the most accurate description of serverless computing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "There are no servers at all: the code runs inside the user's browser, so the provider supplies no compute"
+      },
+      {
+        "id": "b",
+        "text": "It is another name for a VM that the provider resizes for you, while you still patch its operating system"
+      },
+      {
+        "id": "c",
+        "text": "Servers still exist, but the provider runs them; you publish code and are usually billed per execution"
+      },
+      {
+        "id": "d",
+        "text": "It means one small server is reserved for you all day, so you pay a flat hourly price even when idle"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Serverless does not mean servers have vanished. It means you do not provision or patch those servers yourself. You provide the code or workflow, the platform runs it on demand, and billing is usually tied to use. Azure Functions is a common example. You still design for limits, permissions, and cost.",
+    "learn": {
+      "title": "Describe cloud computing",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "basics"
+  },
+  {
+    "id": "cloud-20",
+    "title": "Pricing models, side by side",
+    "skill": "Compare cloud pricing models",
+    "type": "mc",
+    "prompt": "A project will run the same database at a steady size for a year. Another project spikes for two days around an event and is quiet otherwise. Which pricing approach is usually the more sensible starting point for each?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pay-as-you-go for the steady database; a long reservation for the two-day spike"
+      },
+      {
+        "id": "b",
+        "text": "A reserved or committed offer for the steady database; pay-as-you-go (consumption) for the short spike"
+      },
+      {
+        "id": "c",
+        "text": "A one-time capital purchase of extra servers, sized to cover the two-day spike"
+      },
+      {
+        "id": "d",
+        "text": "Spot pricing for the steady database, so it runs on spare capacity that the provider can reclaim at any time"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Pay-as-you-go suits variable or short-lived work. If you know you will use a resource steadily, a reservation or similar committed discount can lower the unit price in exchange for a term commitment. Always check the current offer rules, because names and terms change — but the idea, 'commit for steady use, consume for spikes,' is stable.",
+    "learn": {
+      "title": "Describe cloud computing",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "basics"
+  },
+  {
+    "id": "cloud-25",
+    "title": "More than one landlord",
+    "skill": "Define cloud models",
+    "type": "mc",
+    "prompt": "A company runs its website on one public cloud provider and its analytics on another. Which cloud model describes this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Private cloud"
+      },
+      {
+        "id": "b",
+        "text": "Hybrid cloud"
+      },
+      {
+        "id": "c",
+        "text": "Multicloud"
+      },
+      {
+        "id": "d",
+        "text": "On-premises"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Multicloud means using more than one public cloud provider, for example to use different features or during a migration. Hybrid cloud combines private and public infrastructure. Tools such as Azure Arc can help manage public, private, hybrid, and multicloud environments together.",
+    "learn": {
+      "title": "Define cloud models",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/5-define-cloud-models"
+    },
+    "flavor": "Some caravans trade with two kingdoms at once. The bookkeeping is the hard part.",
+    "technical": false,
+    "section": "basics"
+  },
+  {
+    "id": "cloud-27",
+    "title": "The price of a shared market",
+    "skill": "Define cloud models",
+    "type": "mc",
+    "prompt": "Compared with a private cloud, what does an organisation usually give up when it uses a public cloud?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The ability to add capacity quickly without buying more hardware"
+      },
+      {
+        "id": "b",
+        "text": "Paying only for what it uses, instead of buying equipment up front"
+      },
+      {
+        "id": "c",
+        "text": "Complete control over the underlying resources and their security"
+      },
+      {
+        "id": "d",
+        "text": "Access to services over the internet from almost any location"
+      }
+    ],
+    "answer": "c",
+    "explanation": "A third-party provider builds, runs, and maintains a public cloud, and any customer can buy from it. Scaling needs no up-front capital spend, resources can be created and released quickly, and you pay for what you consume. The trade-off is control: you can't fully control the underlying resources and their security, which a private cloud gives you at a higher cost.",
+    "learn": {
+      "title": "Define cloud models",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/5-define-cloud-models"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "basics"
+  },
+  {
+    "id": "cloud-37",
+    "title": "What wakes the function",
+    "skill": "Describe serverless",
+    "type": "multi",
+    "prompt": "A team is moving small background jobs to Azure Functions. Which of these could start a function run? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A web app calling the function's HTTP endpoint"
+      },
+      {
+        "id": "b",
+        "text": "A schedule that fires at 02:00 every night"
+      },
+      {
+        "id": "c",
+        "text": "The subscription's monthly invoice being issued"
+      },
+      {
+        "id": "d",
+        "text": "A new message arriving on a storage queue"
+      },
+      {
+        "id": "e",
+        "text": "A resource group being given a new name"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "explanation": "Functions are event-driven: an HTTP (REST) call, a timer, or a message from another Azure service such as a queue wakes the function, it runs, and its resources are released when it finishes. An invoice isn't an event a function can bind to, and resource groups can't be renamed at all.",
+    "learn": {
+      "title": "Describe Azure Functions",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-azure-compute-networking-services/6-functions"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "basics"
+  },
+  {
+    "id": "cloud-40",
+    "title": "Cheap, but it can be taken back",
+    "skill": "Compare cloud pricing models",
+    "type": "scenario",
+    "prompt": "A nightly batch job can be stopped and restarted without harm, and the team wants the lowest compute price. Which pricing approach fits best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A three-year commitment, which reserves a fixed capacity for the job each night"
+      },
+      {
+        "id": "b",
+        "text": "On-premises hardware, which avoids any provider charges for the nightly batch job"
+      },
+      {
+        "id": "c",
+        "text": "Pay-as-you-go at the standard rate, which gives the lowest price for any workload"
+      },
+      {
+        "id": "d",
+        "text": "Spare-capacity pricing, such as Spot VMs, which the provider can reclaim"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Spot VMs run on unused capacity at a discount, and the provider can take that capacity back when it needs it, so they suit interruptible, fault-tolerant work such as batch jobs. Commitments such as Reservations or a savings plan suit steady, predictable use, and pay-as-you-go suits short-term or unpredictable work.",
+    "learn": {
+      "title": "Describe cost optimization options in Azure",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cost-management-azure/7a-describe-cost-optimization-options"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "basics"
   },
   {
     "id": "cloud-07",
@@ -217,29 +435,30 @@ window.CloudQuestData.encounters["cloud"] = [
     "options": [
       {
         "id": "a",
-        "text": "The cloud provider is responsible for everything, including your passwords and the data you store"
+        "text": "The provider is responsible for everything in the cloud, including your passwords and the data you store"
       },
       {
         "id": "b",
-        "text": "You are responsible for the physical datacenter even when you use a public cloud"
+        "text": "You stay responsible for the physical datacenter and its hosts, even when you use a public cloud"
       },
       {
         "id": "c",
-        "text": "Responsibility is shared: the provider always handles some parts of the stack, and you remain responsible for others, such as your data and access"
+        "text": "Responsibility is fixed: the split is exactly the same for IaaS, PaaS, and SaaS, so the service type you pick never matters"
       },
       {
         "id": "d",
-        "text": "Shared responsibility applies only to email services"
+        "text": "Responsibility is shared: the provider always handles some layers, and you keep others, such as your data and access"
       }
     ],
-    "answer": "c",
+    "answer": "d",
     "explanation": "Public cloud does not mean the provider takes on every risk. The provider is responsible for the underlying cloud platform (and, always, the physical datacenter in a public cloud). You remain responsible for things such as your data, identities, and the way you configure services. The exact split shifts with the service type: you do more of the work on IaaS than on SaaS.",
     "learn": {
       "title": "Describe cloud computing",
       "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "types"
   },
   {
     "id": "cloud-08",
@@ -272,7 +491,8 @@ window.CloudQuestData.encounters["cloud"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "types"
   },
   {
     "id": "cloud-09",
@@ -283,7 +503,7 @@ window.CloudQuestData.encounters["cloud"] = [
     "options": [
       {
         "id": "a",
-        "text": "A finished application, such as a web mailbox, that you only sign in to"
+        "text": "A finished application, such as a web mailbox, that you sign in to and configure"
       },
       {
         "id": "b",
@@ -291,11 +511,11 @@ window.CloudQuestData.encounters["cloud"] = [
       },
       {
         "id": "c",
-        "text": "A platform that completely hides servers and only lets you paste in application code"
+        "text": "A managed platform where you deploy your code, and the provider runs and patches the operating system and runtime for you"
       },
       {
         "id": "d",
-        "text": "A physical server that a courier delivers to your office"
+        "text": "Servers you buy and install in your own datacenter, then manage for their whole life"
       }
     ],
     "answer": "b",
@@ -305,7 +525,8 @@ window.CloudQuestData.encounters["cloud"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "types"
   },
   {
     "id": "cloud-10",
@@ -316,7 +537,7 @@ window.CloudQuestData.encounters["cloud"] = [
     "options": [
       {
         "id": "a",
-        "text": "IaaS, because every web app must run on a virtual machine you patch yourself"
+        "text": "IaaS, because every web app must run on a virtual machine that you patch yourself"
       },
       {
         "id": "b",
@@ -338,7 +559,8 @@ window.CloudQuestData.encounters["cloud"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "types"
   },
   {
     "id": "cloud-11",
@@ -349,29 +571,30 @@ window.CloudQuestData.encounters["cloud"] = [
     "options": [
       {
         "id": "a",
-        "text": "A virtual machine you create and then install a database engine on"
+        "text": "An email or office app you use in the browser on a subscription, with the provider running the application"
       },
       {
         "id": "b",
-        "text": "A managed app platform where you deploy a custom API you wrote"
+        "text": "A virtual machine you create in the cloud, and then install, configure, and patch a database engine on yourself"
       },
       {
         "id": "c",
-        "text": "An email or office application you use in the browser under a subscription, where the provider runs the application for you"
+        "text": "A managed app platform where you deploy and run a custom API that your own team has written"
       },
       {
         "id": "d",
-        "text": "A rack of disks you mount in a cupboard"
+        "text": "A cloud storage account where you upload backups and manage the access keys and the redundancy"
       }
     ],
-    "answer": "c",
+    "answer": "a",
     "explanation": "SaaS is a complete application delivered as a service. You sign in and use it; you do not install or patch the app yourself. Microsoft 365 is a well-known example. You still decide who in your organization may use it and how you handle the data you put in it.",
     "learn": {
       "title": "Describe cloud service types",
       "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "types"
   },
   {
     "id": "cloud-12",
@@ -420,296 +643,8 @@ window.CloudQuestData.encounters["cloud"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/"
     },
     "flavor": "",
-    "technical": false
-  },
-  {
-    "id": "cloud-13",
-    "title": "Staying up: high availability",
-    "skill": "Describe the benefits of high availability and scalability",
-    "type": "mc",
-    "prompt": "What does high availability mean in a cloud context?",
-    "options": [
-      {
-        "id": "a",
-        "text": "The service is designed to keep running, with little downtime, often backed by a service-level agreement (SLA)"
-      },
-      {
-        "id": "b",
-        "text": "The service can only be used during office hours"
-      },
-      {
-        "id": "c",
-        "text": "The service is always free"
-      },
-      {
-        "id": "d",
-        "text": "Data is deleted after 30 days so the system stays 'available'"
-      }
-    ],
-    "answer": "a",
-    "explanation": "High availability is about keeping a service running even when something fails. Cloud providers design for this with redundancy and published SLAs that describe a target uptime. High availability is not the same thing as scalability, which is about handling more (or less) load.",
-    "learn": {
-      "title": "Describe the benefits of using cloud services",
-      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/"
-    },
-    "flavor": "",
-    "technical": false
-  },
-  {
-    "id": "cloud-14",
-    "title": "Scale out, or scale up?",
-    "skill": "Describe the benefits of high availability and scalability",
-    "type": "mc",
-    "prompt": "A booking site adds more web servers when traffic rises, then removes them when traffic falls. What is this an example of?",
-    "options": [
-      {
-        "id": "a",
-        "text": "Vertical scaling only (scale up), because the existing server was made bigger"
-      },
-      {
-        "id": "b",
-        "text": "Horizontal scaling (scale out and in), because the number of instances changed"
-      },
-      {
-        "id": "c",
-        "text": "Capital expenditure, because new physical boxes were purchased for the office"
-      },
-      {
-        "id": "d",
-        "text": "A private cloud, because the site is used by the public"
-      }
-    ],
-    "answer": "b",
-    "explanation": "Horizontal scaling adds or removes instances. Vertical scaling changes the size of an existing instance (more CPU or memory). Cloud services often support both, and some can scale automatically with demand — a related idea called elasticity.",
-    "learn": {
-      "title": "Describe the benefits of using cloud services",
-      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/"
-    },
-    "flavor": "",
-    "technical": false
-  },
-  {
-    "id": "cloud-15",
-    "title": "Elasticity is not a synonym for backup",
-    "skill": "Describe the benefits of high availability and scalability",
-    "type": "tf",
-    "prompt": "Elasticity means a service can automatically add or remove resources as demand changes, so you use (and pay for) closer to what you need at the time.",
-    "options": [
-      {
-        "id": "true",
-        "text": "True"
-      },
-      {
-        "id": "false",
-        "text": "False"
-      }
-    ],
-    "answer": "true",
-    "explanation": "Elasticity is automatic scaling with demand. It is one reason cloud costs can follow usage more closely than a fixed stack of office servers. It is not the same as backup, disaster recovery, or high availability, even though a well-designed system may need all of these.",
-    "learn": {
-      "title": "Describe the benefits of using cloud services",
-      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/"
-    },
-    "flavor": "",
-    "technical": false
-  },
-  {
-    "id": "cloud-16",
-    "title": "Reliability and predictability",
-    "skill": "Describe the benefits of reliability and predictability",
-    "type": "mc",
-    "prompt": "Which pair best matches the cloud benefits of reliability and predictability?",
-    "options": [
-      {
-        "id": "a",
-        "text": "Reliability is about recovering from failure and keeping a workload working; predictability is about performance and cost behaving in ways you can plan for"
-      },
-      {
-        "id": "b",
-        "text": "Reliability means the price never changes; predictability means backups are optional"
-      },
-      {
-        "id": "c",
-        "text": "Both words only refer to the color scheme of a portal"
-      },
-      {
-        "id": "d",
-        "text": "Reliability is a marketing term with no practical meaning; predictability is the same as IaaS"
-      }
-    ],
-    "answer": "a",
-    "explanation": "Reliability includes designing for failure and being able to recover — for example with redundancy and backups. Predictability has two everyday sides: performance you can plan for, and costs you can estimate and monitor instead of being surprised at the end of the month.",
-    "learn": {
-      "title": "Describe the benefits of using cloud services",
-      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/"
-    },
-    "flavor": "",
-    "technical": false
-  },
-  {
-    "id": "cloud-17",
-    "title": "Security does not end at the provider",
-    "skill": "Describe the benefits of security and governance",
-    "type": "scenario",
-    "prompt": "A team moves a public website to a well-known cloud provider and says, 'The provider is secure, so we do not need accounts, reviews, or access rules of our own.' What is the sound response?",
-    "options": [
-      {
-        "id": "a",
-        "text": "They are right: the shared responsibility model puts every security task on the provider"
-      },
-      {
-        "id": "b",
-        "text": "The provider secures parts of the platform, but the team still has to govern identities, configuration, and the data they put in the cloud"
-      },
-      {
-        "id": "c",
-        "text": "Cloud platforms cannot offer any security tools, so the team must move back on-premises"
-      },
-      {
-        "id": "d",
-        "text": "Governance is only a concern for banks in a single country"
-      }
-    ],
-    "answer": "b",
-    "explanation": "A benefit of cloud is that providers invest heavily in physical and platform security, and they offer tools for policy, identity, and monitoring. That does not remove your job. You still decide who has access, how resources are configured, and how data is classified and protected.",
-    "learn": {
-      "title": "Describe the benefits of using cloud services",
-      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/"
-    },
-    "flavor": "",
-    "technical": false
-  },
-  {
-    "id": "cloud-18",
-    "title": "Manageability in practice",
-    "skill": "Describe the benefits of manageability",
-    "type": "mc",
-    "prompt": "Which example best illustrates the manageability benefit of cloud services?",
-    "options": [
-      {
-        "id": "a",
-        "text": "You can manage resources through a web portal, command-line tools, and APIs, and often automate changes instead of walking to a server room"
-      },
-      {
-        "id": "b",
-        "text": "You can never automate a change, because cloud resources are always changed by hand"
-      },
-      {
-        "id": "c",
-        "text": "You must fly to the provider's datacenter to reboot a virtual machine"
-      },
-      {
-        "id": "d",
-        "text": "Manageability means no one is allowed to look at logs"
-      }
-    ],
-    "answer": "a",
-    "explanation": "Cloud platforms are built to be managed remotely: portals, shells, APIs, and templates. That makes routine work easier to standardise and audit. Manageability is about how you operate the environment, not about hiding it.",
-    "learn": {
-      "title": "Describe the benefits of using cloud services",
-      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/"
-    },
-    "flavor": "",
-    "technical": false
-  },
-  {
-    "id": "cloud-19",
-    "title": "What 'serverless' really means",
-    "skill": "Describe serverless",
-    "type": "mc",
-    "prompt": "What is the most accurate description of serverless computing?",
-    "options": [
-      {
-        "id": "a",
-        "text": "There are no servers anywhere; code runs on the user's keyboard"
-      },
-      {
-        "id": "b",
-        "text": "You still use servers, but the provider runs them. You publish code or a workflow and are typically billed for the executions, not for a server you keep running all day"
-      },
-      {
-        "id": "c",
-        "text": "Serverless is another name for a virtual machine you patch every week"
-      },
-      {
-        "id": "d",
-        "text": "Serverless means the application cannot connect to a database"
-      }
-    ],
-    "answer": "b",
-    "explanation": "Serverless does not mean servers have vanished. It means you do not provision or patch those servers yourself. You provide the code or workflow, the platform runs it on demand, and billing is usually tied to use. Azure Functions is a common example. You still design for limits, permissions, and cost.",
-    "learn": {
-      "title": "Describe cloud computing",
-      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/"
-    },
-    "flavor": "",
-    "technical": false
-  },
-  {
-    "id": "cloud-20",
-    "title": "Pricing models, side by side",
-    "skill": "Compare cloud pricing models",
-    "type": "mc",
-    "prompt": "A project will run the same database at a steady size for a year. Another project spikes for two days around an event and is quiet otherwise. Which pricing approach is usually the more sensible starting point for each?",
-    "options": [
-      {
-        "id": "a",
-        "text": "Pay-as-you-go for the steady database; a long reservation for the two-day spike"
-      },
-      {
-        "id": "b",
-        "text": "A reserved or committed offer for the steady database; pay-as-you-go (consumption) for the short spike"
-      },
-      {
-        "id": "c",
-        "text": "Both must be paid as a one-time CapEx purchase of hardware"
-      },
-      {
-        "id": "d",
-        "text": "Cloud pricing is random and cannot be planned"
-      }
-    ],
-    "answer": "b",
-    "explanation": "Pay-as-you-go suits variable or short-lived work. If you know you will use a resource steadily, a reservation or similar committed discount can lower the unit price in exchange for a term commitment. Always check the current offer rules, because names and terms change — but the idea, 'commit for steady use, consume for spikes,' is stable.",
-    "learn": {
-      "title": "Describe cloud computing",
-      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/"
-    },
-    "flavor": "",
-    "technical": false
-  },
-  {
-    "id": "cloud-21",
-    "title": "Regions and distance, in general",
-    "skill": "Describe the benefits of high availability and scalability",
-    "type": "mc",
-    "prompt": "Why do cloud providers offer more than one geographic region?",
-    "options": [
-      {
-        "id": "a",
-        "text": "Only so that marketing teams have more names to print"
-      },
-      {
-        "id": "b",
-        "text": "So you can place services closer to users, meet data-residency needs, and design for recovery if one location has a major outage"
-      },
-      {
-        "id": "c",
-        "text": "Because a cloud can legally operate in only one city worldwide"
-      },
-      {
-        "id": "d",
-        "text": "Because virtual machines cannot start unless every region is used at once"
-      }
-    ],
-    "answer": "b",
-    "explanation": "Regions let you choose where resources live. That matters for latency, for laws and policies about where data is stored, and for resilience: a design that copies or fails over to another region can survive a large local failure. The exact options depend on the provider and the service.",
-    "learn": {
-      "title": "Describe the benefits of using cloud services",
-      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/"
-    },
-    "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "types"
   },
   {
     "id": "cloud-22",
@@ -720,29 +655,30 @@ window.CloudQuestData.encounters["cloud"] = [
     "options": [
       {
         "id": "a",
-        "text": "Build an IaaS mail server and learn to patch it as you go"
+        "text": "Build a mail server on IaaS VMs and learn to patch and back it up as you go"
       },
       {
         "id": "b",
-        "text": "Use a SaaS office and email suite, and spend your effort on accounts and good sharing habits"
+        "text": "Develop a custom email app on a PaaS platform, then deploy it for the group"
       },
       {
         "id": "c",
-        "text": "Buy a hardware rack before you choose any software"
+        "text": "Use a SaaS office and email suite, and focus on accounts and sharing habits"
       },
       {
         "id": "d",
-        "text": "Write a custom PaaS operating system"
+        "text": "Buy a small on-premises server and install an office and email suite on it"
       }
     ],
-    "answer": "b",
+    "answer": "c",
     "explanation": "When a ready-made application already covers the need and you do not want to run the servers, SaaS is the straightforward choice. IaaS would shift a lot of operations onto a small volunteer team. You still need to manage who has access and how files are shared.",
     "learn": {
       "title": "Describe cloud service types",
       "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/"
     },
     "flavor": "A community workshop needs a simple public site and a mailbox, not a private datacenter.",
-    "technical": false
+    "technical": false,
+    "section": "types"
   },
   {
     "id": "cloud-23",
@@ -779,7 +715,374 @@ window.CloudQuestData.encounters["cloud"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "types"
+  },
+  {
+    "id": "cloud-28",
+    "title": "Who patches the platform?",
+    "skill": "Describe the shared responsibility model",
+    "type": "tf",
+    "prompt": "When you move an application from IaaS virtual machines to a PaaS service, you remain responsible for patching the operating system underneath it.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "answer": "false",
+    "explanation": "False. In IaaS the customer manages the operating system. In PaaS the provider takes over the operating system, along with the physical infrastructure and middleware. You remain responsible for your application, your data, the devices allowed to connect, and your accounts and identities.",
+    "learn": {
+      "title": "Describe the shared responsibility model",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/4-describe-shared-responsibility-model"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "types"
+  },
+  {
+    "id": "cloud-29",
+    "title": "Moving the old workshop as it stands",
+    "skill": "Identify appropriate use cases for each cloud service type",
+    "type": "scenario",
+    "prompt": "A company wants to move its existing servers to the cloud quickly, recreating a setup similar to its datacenter, before considering any redesign. Which service type fits this first step?",
+    "options": [
+      {
+        "id": "a",
+        "text": "IaaS, because a lift-and-shift migration recreates similar resources in the cloud"
+      },
+      {
+        "id": "b",
+        "text": "SaaS, because a finished application replaces every server that the company runs"
+      },
+      {
+        "id": "c",
+        "text": "PaaS, because the company's apps must be rewritten before they can be moved"
+      },
+      {
+        "id": "d",
+        "text": "Serverless, because each server becomes a function that runs only on demand"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Lift-and-shift is a classic IaaS use: you build cloud infrastructure that mirrors what runs on-premises, then move the workloads across, and redesign later if needed. Test and development environments are another good fit, because IaaS lets you spin environments up or down quickly while keeping full control.",
+    "learn": {
+      "title": "Describe Infrastructure as a Service",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/2-describe-infrastructure-service"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "types"
+  },
+  {
+    "id": "cloud-30",
+    "title": "A frame to build on",
+    "skill": "Identify appropriate use cases for each cloud service type",
+    "type": "mc",
+    "prompt": "A development team wants a cloud environment that already provides scalability, high availability, and multitenancy, so it can concentrate on building its own cloud-based applications. Which service type does this describe?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Infrastructure as a service (IaaS), with VMs the team builds"
+      },
+      {
+        "id": "b",
+        "text": "Software as a service (SaaS), with an application it rents"
+      },
+      {
+        "id": "c",
+        "text": "A private cloud, with servers the team buys and operates"
+      },
+      {
+        "id": "d",
+        "text": "Platform as a service (PaaS), used as a development framework"
+      }
+    ],
+    "answer": "d",
+    "explanation": "PaaS works as a development framework: developers build or customise cloud apps on built-in components, and features such as scalability, high availability, and multitenancy come with the platform. Analytics and business intelligence delivered as a service is another common PaaS use.",
+    "learn": {
+      "title": "Describe Platform as a Service",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/3-describe-platform-service"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "types"
+  },
+  {
+    "id": "cloud-31",
+    "title": "Rented, ready-made tools",
+    "skill": "Describe software as a service (SaaS)",
+    "type": "multi",
+    "prompt": "A small charity has no IT staff to patch servers. It wants staff mail, shared document editing, and a way to submit and approve expense claims, all working this month. Which of these needs could it meet by subscribing to SaaS products? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Running its own API on VMs that it configures and patches"
+      },
+      {
+        "id": "b",
+        "text": "Staff email and calendars, used through a browser"
+      },
+      {
+        "id": "c",
+        "text": "Editing shared documents in an online office suite"
+      },
+      {
+        "id": "d",
+        "text": "A custom language runtime for code it writes itself"
+      },
+      {
+        "id": "e",
+        "text": "Submitting and approving staff expense claims online"
+      }
+    ],
+    "answer": [
+      "b",
+      "c",
+      "e"
+    ],
+    "explanation": "With SaaS you rent a finished application and simply use it, so mail, office suites, and expense tools are typical fits for a team with no one to run servers. Running your own code on VMs you patch is IaaS, and building on a managed runtime is PaaS. Even with SaaS, the charity still owns its data, its users' access, and the devices that connect.",
+    "learn": {
+      "title": "Describe Software as a Service",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/4-describe-software-service"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "types"
+  },
+  {
+    "id": "cloud-13",
+    "title": "Staying up: high availability",
+    "skill": "Describe the benefits of high availability and scalability",
+    "type": "mc",
+    "prompt": "What does high availability mean in a cloud context?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The service can scale out automatically, so it always costs you less when more people are using it"
+      },
+      {
+        "id": "b",
+        "text": "The service keeps a backup copy of the data, so anything deleted can be restored for 30 days"
+      },
+      {
+        "id": "c",
+        "text": "The service is designed to stay up with little downtime, often backed by a service-level agreement"
+      },
+      {
+        "id": "d",
+        "text": "The service runs in a single datacenter that is close to its users, so responses arrive faster"
+      }
+    ],
+    "answer": "c",
+    "explanation": "High availability is about keeping a service running even when something fails. Cloud providers design for this with redundancy and published SLAs that describe a target uptime. High availability is not the same thing as scalability, which is about handling more (or less) load.",
+    "learn": {
+      "title": "Describe the benefits of using cloud services",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "benefits"
+  },
+  {
+    "id": "cloud-14",
+    "title": "Scale out, or scale up?",
+    "skill": "Describe the benefits of high availability and scalability",
+    "type": "mc",
+    "prompt": "A booking site adds more web servers when traffic rises, then removes them when traffic falls. What is this an example of?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vertical scaling only (scale up), because the existing server was made biggeger and faster"
+      },
+      {
+        "id": "b",
+        "text": "Horizontal scaling (scale out and in), because the number of instances changed"
+      },
+      {
+        "id": "c",
+        "text": "Capital expenditure, because new physical boxes were purchased for the office"
+      },
+      {
+        "id": "d",
+        "text": "A private cloud, because the site is used by the public"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Horizontal scaling adds or removes instances. Vertical scaling changes the size of an existing instance (more CPU or memory). Cloud services often support both, and some can scale automatically with demand — a related idea called elasticity.",
+    "learn": {
+      "title": "Describe the benefits of using cloud services",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "benefits"
+  },
+  {
+    "id": "cloud-15",
+    "title": "Elasticity is not a synonym for backup",
+    "skill": "Describe the benefits of high availability and scalability",
+    "type": "tf",
+    "prompt": "Elasticity means a service can automatically add or remove resources as demand changes, so you use (and pay for) closer to what you need at the time.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "answer": "true",
+    "explanation": "Elasticity is automatic scaling with demand. It is one reason cloud costs can follow usage more closely than a fixed stack of office servers. It is not the same as backup, disaster recovery, or high availability, even though a well-designed system may need all of these.",
+    "learn": {
+      "title": "Describe the benefits of using cloud services",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "benefits"
+  },
+  {
+    "id": "cloud-16",
+    "title": "Reliability and predictability",
+    "skill": "Describe the benefits of reliability and predictability",
+    "type": "mc",
+    "prompt": "Which pair best matches the cloud benefits of reliability and predictability?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reliability means the monthly price never changes; predictability means the workload never needs to scale out"
+      },
+      {
+        "id": "b",
+        "text": "Reliability means data is always encrypted; predictability means every region offers the same services"
+      },
+      {
+        "id": "c",
+        "text": "Reliability means a provider guarantees zero outages; predictability means usage is billed in advance"
+      },
+      {
+        "id": "d",
+        "text": "Reliability is recovering from failure and staying up; predictability is planning for performance and cost"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Reliability includes designing for failure and being able to recover — for example with redundancy and backups. Predictability has two everyday sides: performance you can plan for, and costs you can estimate and monitor instead of being surprised at the end of the month.",
+    "learn": {
+      "title": "Describe the benefits of using cloud services",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "benefits"
+  },
+  {
+    "id": "cloud-17",
+    "title": "Security does not end at the provider",
+    "skill": "Describe the benefits of security and governance",
+    "type": "scenario",
+    "prompt": "A team moves a public website to a well-known cloud provider and says, 'The provider is secure, so we do not need accounts, reviews, or access rules of our own.' What is the sound response?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The provider secures parts of the platform, but the team still governs identities, configuration, and its data"
+      },
+      {
+        "id": "b",
+        "text": "They are right: under shared responsibility, every security task moves to the provider in a public cloud"
+      },
+      {
+        "id": "c",
+        "text": "They are partly right: the provider handles identities and access, so only the data is the team's concern"
+      },
+      {
+        "id": "d",
+        "text": "They are partly right: security is shared only for IaaS, so a public website needs no governance from their team"
+      }
+    ],
+    "answer": "a",
+    "explanation": "A benefit of cloud is that providers invest heavily in physical and platform security, and they offer tools for policy, identity, and monitoring. That does not remove your job. You still decide who has access, how resources are configured, and how data is classified and protected.",
+    "learn": {
+      "title": "Describe the benefits of using cloud services",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "benefits"
+  },
+  {
+    "id": "cloud-18",
+    "title": "Manageability in practice",
+    "skill": "Describe the benefits of manageability",
+    "type": "mc",
+    "prompt": "Which example best illustrates the manageability benefit of cloud services?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Resources run in more than one region, so a regional outage doesn't take the whole application down"
+      },
+      {
+        "id": "b",
+        "text": "Costs can be forecast from real-time usage data, so the team can plan its budget with more confidence"
+      },
+      {
+        "id": "c",
+        "text": "Templates and policies keep deployments compliant with the organisation's standards and regulations"
+      },
+      {
+        "id": "d",
+        "text": "Resources can be managed through a portal, command line, and APIs, and changes can be automated"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Cloud platforms are built to be managed remotely: portals, shells, APIs, and templates. That makes routine work easier to standardise and audit. Manageability is about how you operate the environment, not about hiding it.",
+    "learn": {
+      "title": "Describe the benefits of using cloud services",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "benefits"
+  },
+  {
+    "id": "cloud-21",
+    "title": "Regions and distance, in general",
+    "skill": "Describe the benefits of high availability and scalability",
+    "type": "mc",
+    "prompt": "Why do cloud providers offer more than one geographic region?",
+    "options": [
+      {
+        "id": "a",
+        "text": "So that each customer can be given a region of their own, which no other customer is allowed to use"
+      },
+      {
+        "id": "b",
+        "text": "Because each region offers exactly the same services, prices, and features as every other region"
+      },
+      {
+        "id": "c",
+        "text": "Because a workload must be deployed to every region at once before any of its VMs can start running"
+      },
+      {
+        "id": "d",
+        "text": "So services can be placed near users, meet data-residency needs, and recover if one location fails"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Regions let you choose where resources live. That matters for latency, for laws and policies about where data is stored, and for resilience: a design that copies or fails over to another region can survive a large local failure. The exact options depend on the provider and the service.",
+    "learn": {
+      "title": "Describe the benefits of using cloud services",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "benefits"
   },
   {
     "id": "cloud-24",
@@ -790,62 +1093,30 @@ window.CloudQuestData.encounters["cloud"] = [
     "options": [
       {
         "id": "a",
-        "text": "The flyer is correct for every workload, so no further thinking is required"
+        "text": "Cloud can cut waste and improve uptime if designed and run well, but costs depend on usage and outages still happen"
       },
       {
         "id": "b",
-        "text": "Cloud can reduce waste and improve uptime when you design and operate it well, but costs depend on usage and configuration, and outages can still happen"
+        "text": "The flyer is right for every workload, because the provider's SLA guarantees both the lowest cost and full uptime always"
       },
       {
         "id": "c",
-        "text": "Cloud is always more expensive than owning servers, so the flyer is simply reversed"
+        "text": "The flyer is reversed: the cloud is always more expensive than owning servers, but it does never go down"
       },
       {
         "id": "d",
-        "text": "Uptime is guaranteed for every free hobby project, worldwide"
+        "text": "The flyer is right about uptime but wrong about cost, because every cloud service has a 100% uptime SLA"
       }
     ],
-    "answer": "b",
+    "answer": "a",
     "explanation": "Cloud is a set of tools, not a guarantee. You can often improve availability and avoid buying spare hardware you rarely use, but a mis-sized or forgotten resource can cost more than you expect, and no provider is immune to incidents. Read the SLA, watch actual spend, and design for failure.",
     "learn": {
       "title": "Describe the benefits of using cloud services",
       "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/"
     },
     "flavor": "In the Commons, every grand claim is tested against evidence.",
-    "technical": false
-  },
-  {
-    "id": "cloud-25",
-    "title": "More than one landlord",
-    "skill": "Define cloud models",
-    "type": "mc",
-    "prompt": "A company runs its website on one public cloud provider and its analytics on another. Which cloud model describes this?",
-    "options": [
-      {
-        "id": "a",
-        "text": "Private cloud"
-      },
-      {
-        "id": "b",
-        "text": "Hybrid cloud"
-      },
-      {
-        "id": "c",
-        "text": "Multicloud"
-      },
-      {
-        "id": "d",
-        "text": "On-premises"
-      }
-    ],
-    "answer": "c",
-    "explanation": "Multicloud means using more than one public cloud provider, for example to use different features or during a migration. Hybrid cloud combines private and public infrastructure. Tools such as Azure Arc can help manage public, private, hybrid, and multicloud environments together.",
-    "learn": {
-      "title": "Define cloud models",
-      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/5-define-cloud-models"
-    },
-    "flavor": "Some caravans trade with two kingdoms at once. The bookkeeping is the hard part.",
-    "technical": false
+    "technical": false,
+    "section": "benefits"
   },
   {
     "id": "cloud-26",
@@ -868,7 +1139,7 @@ window.CloudQuestData.encounters["cloud"] = [
       },
       {
         "id": "d",
-        "text": "Leave it running so it starts faster on Monday"
+        "text": "Leave it running all weekend, so it starts faster on Monday"
       }
     ],
     "answer": "b",
@@ -878,6 +1149,252 @@ window.CloudQuestData.encounters["cloud"] = [
       "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/5a-describe-sustainability-cloud"
     },
     "flavor": "",
-    "technical": false
+    "technical": false,
+    "section": "benefits"
+  },
+  {
+    "id": "cloud-32",
+    "title": "Promises with numbers",
+    "skill": "Describe the benefits of high availability and scalability",
+    "type": "mc",
+    "prompt": "When an architect designs for high availability, which document sets out the uptime a cloud service is guaranteed to deliver?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The architect's own capacity-planning spreadsheet"
+      },
+      {
+        "id": "b",
+        "text": "The service-level agreement (SLA) for that service"
+      },
+      {
+        "id": "c",
+        "text": "The tags placed on the service's resource group"
+      },
+      {
+        "id": "d",
+        "text": "The diagram of the provider's datacenter network"
+      }
+    ],
+    "answer": "b",
+    "explanation": "High availability means keeping an application available despite disruptions. Each service's uptime guarantee is written into its service-level agreement (SLA), and those guarantees differ from service to service, so you design around them. Scalability is a separate benefit: adjusting resources to meet demand.",
+    "learn": {
+      "title": "High availability and scalability in the cloud",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/2-high-availability-scalability-cloud"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "benefits"
+  },
+  {
+    "id": "cloud-33",
+    "title": "When one region falls dark",
+    "skill": "Describe the benefits of reliability and predictability",
+    "type": "scenario",
+    "prompt": "A disaster takes one cloud region offline, yet a well-designed application keeps serving its users. Which cloud characteristic makes that possible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Its consumption pricing, which pauses billing until the region comes back"
+      },
+      {
+        "id": "b",
+        "text": "Its use of tags, which move resources to another region automatically"
+      },
+      {
+        "id": "c",
+        "text": "Its SaaS model, which keeps a copy of every customer app on each device"
+      },
+      {
+        "id": "d",
+        "text": "Its decentralised design, with resources in regions around the world"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Reliability is a system's ability to recover from failures and keep working, and it is one of the pillars of the Azure Well-Architected Framework. Because the cloud is decentralised, you can place resources in regions across the world, so a disaster in one region leaves copies running elsewhere.",
+    "learn": {
+      "title": "Reliability and predictability in the cloud",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/3-reliability-predictability-cloud"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "benefits"
+  },
+  {
+    "id": "cloud-34",
+    "title": "Two kinds of forecast",
+    "skill": "Describe the benefits of reliability and predictability",
+    "type": "match",
+    "prompt": "Match each practice with the kind of predictability it supports.",
+    "options": {
+      "left": [
+        {
+          "id": "auto",
+          "text": "Autoscaling and load balancing"
+        },
+        {
+          "id": "track",
+          "text": "Tracking resource use in real time and analysing spending trends"
+        }
+      ],
+      "right": [
+        {
+          "id": "cost",
+          "text": "Cost predictability"
+        },
+        {
+          "id": "perf",
+          "text": "Performance predictability"
+        }
+      ]
+    },
+    "answer": {
+      "auto": "perf",
+      "track": "cost"
+    },
+    "explanation": "Predictability comes in two kinds. Performance predictability is about having the resources needed for a good customer experience, and autoscaling, load balancing, and high availability support it. Cost predictability is about forecasting cloud spend, helped by real-time tracking, monitoring, and spending analysis.",
+    "learn": {
+      "title": "Reliability and predictability in the cloud",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/3-reliability-predictability-cloud"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "benefits"
+  },
+  {
+    "id": "cloud-35",
+    "title": "Floods at the gate",
+    "skill": "Describe the benefits of security and governance",
+    "type": "mc",
+    "prompt": "Which of these security threats is a large cloud provider usually better placed to absorb than a single customer, because of the sheer size of its network?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Distributed denial of service (DDoS) attacks"
+      },
+      {
+        "id": "b",
+        "text": "Weak passwords chosen by customers' own staff"
+      },
+      {
+        "id": "c",
+        "text": "Data that customers share with the wrong people"
+      },
+      {
+        "id": "d",
+        "text": "Customers' own application code that is insecure"
+      }
+    ],
+    "answer": "a",
+    "explanation": "A provider's huge network capacity lets it soak up distributed denial of service (DDoS) floods that would overwhelm a single organisation, which makes the network more robust. Weak passwords, careless sharing, and insecure application code are still the customer's problem under the shared responsibility model.",
+    "learn": {
+      "title": "Security and governance in the cloud",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/4-security-governance-cloud"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "benefits"
+  },
+  {
+    "id": "cloud-36",
+    "title": "Of the cloud, or in it?",
+    "skill": "Describe the benefits of manageability",
+    "type": "mc",
+    "prompt": "Cloud manageability covers management of the cloud (what happens to the resources) and management in the cloud (how you work with them). Which example is management in the cloud?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Resources scaling automatically when demand rises, without anyone stepping in"
+      },
+      {
+        "id": "b",
+        "text": "Failing resources being detected and replaced automatically by the platform"
+      },
+      {
+        "id": "c",
+        "text": "Using the web portal, a command line, or APIs to work with resources"
+      },
+      {
+        "id": "d",
+        "text": "Deploying resources from a prebuilt template rather than configuring each one"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Management of the cloud is about the resources themselves: automatic scaling, deploying from templates, health monitoring, automatic replacement of failing resources, and real-time alerts. Management in the cloud is about the tools you use to work with them: a web portal, a command-line interface, APIs, or PowerShell.",
+    "learn": {
+      "title": "Manageability in the cloud",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/5-manageability-cloud"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "benefits"
+  },
+  {
+    "id": "cloud-38",
+    "title": "Too big for the job",
+    "skill": "Describe sustainability considerations in the cloud",
+    "type": "scenario",
+    "prompt": "Monitoring shows a VM's CPU rarely goes above 10%, even at busy times. Which action best supports both sustainability and cost?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add a second VM of the same size, so that the load is spread out further"
+      },
+      {
+        "id": "b",
+        "text": "Right-size the VM to a smaller size that still meets the workload's needs"
+      },
+      {
+        "id": "c",
+        "text": "Move the VM to another region, so that it runs on newer hardware there"
+      },
+      {
+        "id": "d",
+        "text": "Stop monitoring the VM, so that the collected data uses less storage"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Matching resources to real demand is the core sustainability habit: right-size, automate (scale down or shut down idle resources), monitor usage, and keep optimising. A VM that idles at 10% CPU wastes both money and energy, so a smaller size that still meets the workload is the better choice.",
+    "learn": {
+      "title": "Sustainability considerations in the cloud",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/5a-describe-sustainability-cloud"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "benefits"
+  },
+  {
+    "id": "cloud-39",
+    "title": "Separate buildings in one city",
+    "skill": "Describe the benefits of high availability and scalability",
+    "type": "mc",
+    "prompt": "Inside a single cloud region, what is an availability zone?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One or more separate datacenters with their own power, cooling, and networking"
+      },
+      {
+        "id": "b",
+        "text": "A pricing tier that gives a discount to workloads which can be interrupted at any time"
+      },
+      {
+        "id": "c",
+        "text": "A folder that groups related resources so you can manage and delete them together"
+      },
+      {
+        "id": "d",
+        "text": "A second region at least 300 miles away that receives copies of data for disaster recovery"
+      }
+    ],
+    "answer": "a",
+    "explanation": "An availability zone is a physically separate location inside a region, made up of one or more datacenters with independent power, cooling, and networking. If one zone fails, the others keep running. Region pairs, which sit much further apart, are a different idea, and resource groups are only a management container.",
+    "learn": {
+      "title": "Describe Azure physical infrastructure",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-core-architectural-components-of-azure/5-describe-azure-physical-infrastructure"
+    },
+    "flavor": "",
+    "technical": false,
+    "section": "benefits"
   }
 ];
