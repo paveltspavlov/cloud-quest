@@ -19,11 +19,18 @@ Exam coverage follows the official study guides:
 
 | Realm | Topic | Encounters |
 | --- | --- | ---: |
-| The Cloud Commons | General cloud theory | 26 |
-| The Arcane Grove | General AI theory | 34 |
-| The Azure Citadel | AZ-900 | 64 |
-| The Foundry of Minds | AI-901 | 57 |
-| **Total** |  | **181** |
+| The Cloud Commons | General cloud theory | 40 |
+| The Arcane Grove | General AI theory | 48 |
+| The Azure Citadel | AZ-900 | 137 |
+| The Foundry of Minds | AI-901 | 97 |
+| **Total** |  | **322** |
+
+By section:
+
+- **AZ-900:** cloud concepts 33 (exam weight 25–30%), architecture and services 65 (35–40%), management and governance 39 (30–35%).
+- **AI-901:** AI concepts and capabilities 42 (40–45%), implementing AI solutions with Microsoft Foundry 55 (55–60%).
+- **Cloud Commons:** basics, models, and cost 12; shared responsibility and service types 12; benefits 16.
+- **Arcane Grove:** foundations 4; generative AI, prompts, and agents 12; responsible AI 7; language, speech, and vision 17; information extraction and RAG 8.
 
 AI-901 implementation topics (Foundry SDK, agents, Azure Language, Speech and Voice Live, vision and image generation, Content Understanding, Foundry IQ, and voice agents) are kept beginner-friendly. Items that are more technical are marked in the encounter.
 
@@ -36,6 +43,16 @@ The four realms were checked against the current study guides and Microsoft Lear
 - **General realms:** Responsible AI links now point to the Learn unit, not the Azure Machine Learning docs page. New encounters cover multicloud, sustainability, CNNs, vision transformers, the speech recognition pipeline, RAG chunking and vector search, multi-agent systems, conversation history, and OCR.
 
 Encounter IDs were kept wherever a skill was rewritten, so saved progress still applies. The service worker cache name was bumped to `cloud-quest-v3`, so returning visitors get the new content. `build_data.py` now also prints a soft lint, which is only a warning. It reports answer-position spread and cases where the correct option is much longer than the others.
+
+### Learn expansion and the Codex — 1 December 2026 (second pass)
+
+- **141 new encounters**, written from a live re-check of the same five Learn paths and both study guides: AZ-900 +73 (most of them for cloud concepts and management, which were thin), AI-901 +40, Cloud Commons +14, and Arcane Grove +14. New items live in `_src/expand_*.py`, and `build_data.py` appends them to each realm.
+- **Sections:** `_src/sections.py` maps every skill to a study-guide domain (AZ-900, AI-901) or a topic area (the theory realms). Realm pages now list encounters grouped by section, in section order. IDs are unchanged, so saved progress still applies.
+- **The Codex:** original study notes in `_src/concepts.py`, generated to `js/concepts.js`. Routes are `#/codex` (all realms), `#/codex/<realm>` (realm overview), and `#/codex/<realm>/<section>` (topic notes with Learn links and a "Practise this section" button).
+- **Answer-cue clean-up:** 28 older Cloud Commons and Arcane Grove items whose correct option was much longer than every distractor now have plausible, similar-length distractors and rotated answer letters. The meaning of each correct answer is unchanged. A second pass gave 16 more of them (and lengthened one distractor in 9 of the 28) more plausible distractors, so the correct option is no longer usually the longest. Their answer letters and correct options are unchanged, so 44 older items differ in total.
+- **Pattern and originality checks:** new select-all items vary how many options are correct (3 or 4) and which letters they use, new true/false items are not all False, and new match items never pair rows in order. A script compares every new item and concept note with the saved Learn unit text, and no 12-word run is copied.
+
+**Publishing order:** `sw.js` serves cached files first. Its cache name is now `cloud-quest-v4`. Publish the new `js/` files (including `js/concepts.js`), `index.html`, and `css/styles.css` together with, or before, the new `sw.js`, and never publish the v4 `sw.js` on its own ahead of them.
 
 ## How to run it locally
 
@@ -88,6 +105,10 @@ Question text lives in Python sources under `_src/`:
 - `_src/encounters_ai.py`
 - `_src/encounters_az900.py`
 - `_src/encounters_ai901.py`
+- `_src/expand_cloud.py`, `_src/expand_ai.py`, `_src/expand_az900.py`, `_src/expand_ai901.py` (1 December 2026 expansion)
+- `_src/sections.py` (skill → section map)
+- `_src/concepts.py` (Codex study notes)
+- `_src/qhelp.py` (small helpers for the expansion files)
 - `_src/learn.py` (Microsoft Learn URLs)
 
 Regenerate the committed JavaScript with:
@@ -96,7 +117,7 @@ Regenerate the committed JavaScript with:
 python3 _src/build_data.py
 ```
 
-That script validates IDs, answers, and Learn URLs, then writes `js/encounters-*.js` and `js/meta.js`. Those generated files are what GitHub Pages serves; there is no build step at publish time.
+That script validates IDs, answers, and Learn URLs, then writes `js/encounters-*.js`, `js/concepts.js`, and `js/meta.js`. Those generated files are what GitHub Pages serves; there is no build step at publish time.
 
 ## Accessibility and offline use
 

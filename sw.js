@@ -1,5 +1,5 @@
 /* Cloud Quest service worker — caches the app shell for offline use. */
-const CACHE = "cloud-quest-v3";
+const CACHE = "cloud-quest-v4";
 const ASSETS = [
   "./",
   "./index.html",
@@ -9,6 +9,7 @@ const ASSETS = [
   "./js/encounters-ai.js",
   "./js/encounters-az900.js",
   "./js/encounters-ai901.js",
+  "./js/concepts.js",
   "./js/storage.js",
   "./js/app.js",
   "./manifest.json",
