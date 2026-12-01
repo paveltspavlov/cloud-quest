@@ -813,5 +813,71 @@ window.CloudQuestData.encounters["cloud"] = [
     },
     "flavor": "In the Commons, every grand claim is tested against evidence.",
     "technical": false
+  },
+  {
+    "id": "cloud-25",
+    "title": "More than one landlord",
+    "skill": "Define cloud models",
+    "type": "mc",
+    "prompt": "A company runs its website on one public cloud provider and its analytics on another. Which cloud model describes this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Private cloud"
+      },
+      {
+        "id": "b",
+        "text": "Hybrid cloud"
+      },
+      {
+        "id": "c",
+        "text": "Multicloud"
+      },
+      {
+        "id": "d",
+        "text": "On-premises"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Multicloud means using more than one public cloud provider, for example to use different features or during a migration. Hybrid cloud combines private and public infrastructure. Tools such as Azure Arc can help manage public, private, hybrid, and multicloud environments together.",
+    "learn": {
+      "title": "Define cloud models",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/5-define-cloud-models"
+    },
+    "flavor": "Some caravans trade with two kingdoms at once. The bookkeeping is the hard part.",
+    "technical": false
+  },
+  {
+    "id": "cloud-26",
+    "title": "Leave no lantern burning",
+    "skill": "Describe sustainability considerations in the cloud",
+    "type": "scenario",
+    "prompt": "A development environment is used only during business hours but runs all week. Which change best supports both sustainability and cost goals?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Move it to larger VMs so jobs finish sooner"
+      },
+      {
+        "id": "b",
+        "text": "Automatically shut it down overnight and at weekends"
+      },
+      {
+        "id": "c",
+        "text": "Duplicate it in a second region for safety"
+      },
+      {
+        "id": "d",
+        "text": "Leave it running so it starts faster on Monday"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Cloud scale can improve utilisation, but only if teams match resources to demand. Shutting down unused resources, scaling down when demand drops, right-sizing, and monitoring usage reduce both waste and cost.",
+    "learn": {
+      "title": "Sustainability considerations in the cloud",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/5a-describe-sustainability-cloud"
+    },
+    "flavor": "",
+    "technical": false
   }
 ];

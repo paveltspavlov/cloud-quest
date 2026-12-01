@@ -533,8 +533,8 @@ window.CloudQuestData.encounters["ai"] = [
     },
     "explanation": "Microsoft describes six responsible AI principles: fairness, reliability and safety, privacy and security, inclusiveness, transparency, and accountability. They are a lens for design and review, not a badge you can stamp on an app without evidence. You still need tests, documentation, and a named owner.",
     "learn": {
-      "title": "Responsible AI principles in Azure",
-      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+      "title": "Introduction to AI concepts: Responsible AI",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
     },
     "flavor": "",
     "technical": false
@@ -566,8 +566,8 @@ window.CloudQuestData.encounters["ai"] = [
     "answer": "a",
     "explanation": "Fairness asks whether a system treats people justly. A model that mirrors a narrow past will often repeat that narrowness. High confidence is not proof of a fair process. Measure outcomes, fix data and design problems, and keep a human decision in the loop for high-stakes uses.",
     "learn": {
-      "title": "Responsible AI principles in Azure",
-      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+      "title": "Introduction to AI concepts: Responsible AI",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
     },
     "flavor": "",
     "technical": false
@@ -599,8 +599,8 @@ window.CloudQuestData.encounters["ai"] = [
     "answer": "b",
     "explanation": "Prompts and uploads can be stored, logged, or used to improve a service, depending on the tool and its terms. Treat anything you type as data you are sharing. Work and personal secrets do not belong in an unapproved public tool. This is a privacy and security issue, not just etiquette.",
     "learn": {
-      "title": "Responsible AI principles in Azure",
-      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+      "title": "Introduction to AI concepts: Responsible AI",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
     },
     "flavor": "",
     "technical": false
@@ -624,8 +624,8 @@ window.CloudQuestData.encounters["ai"] = [
     "answer": "true",
     "explanation": "Transparency means people are not tricked into thinking a system is a human, and that you can explain what it does, what it cannot do, and what data it uses. You do not need to recite the whole training method, but you do need an honest, understandable account.",
     "learn": {
-      "title": "Responsible AI principles in Azure",
-      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+      "title": "Introduction to AI concepts: Responsible AI",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
     },
     "flavor": "",
     "technical": false
@@ -657,8 +657,8 @@ window.CloudQuestData.encounters["ai"] = [
     "answer": "b",
     "explanation": "Accountability stays with the people and institutions that deploy the system. A model is a tool. If you use it in a process that affects someone, you need a review path, a record of how it was used, and a person who can correct harm.",
     "learn": {
-      "title": "Responsible AI principles in Azure",
-      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+      "title": "Introduction to AI concepts: Responsible AI",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
     },
     "flavor": "",
     "technical": false
@@ -690,8 +690,8 @@ window.CloudQuestData.encounters["ai"] = [
     "answer": "b",
     "explanation": "Reliability and safety mean the system should do what you intend and fail in a way that does not cause harm. Invented medical doses are a serious failure. Confidence is not a fix. Limit the scope, add checks, or choose a different process.",
     "learn": {
-      "title": "Responsible AI principles in Azure",
-      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+      "title": "Introduction to AI concepts: Responsible AI",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
     },
     "flavor": "",
     "technical": false
@@ -723,8 +723,8 @@ window.CloudQuestData.encounters["ai"] = [
     "answer": "b",
     "explanation": "Inclusiveness means people are not shut out because of language, disability, or context. That can include multiple languages, captions, alternatives to voice-only interfaces, and test data that is not limited to one group. Convenience in the lab is not a good enough standard.",
     "learn": {
-      "title": "Responsible AI principles in Azure",
-      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+      "title": "Introduction to AI concepts: Responsible AI",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/7-responsible-ai"
     },
     "flavor": "",
     "technical": false
@@ -940,6 +940,272 @@ window.CloudQuestData.encounters["ai"] = [
     "learn": {
       "title": "Introduction to computer vision concepts",
       "url": "https://learn.microsoft.com/en-us/training/modules/introduction-computer-vision/"
+    },
+    "flavor": "",
+    "technical": false
+  },
+  {
+    "id": "ai-27",
+    "title": "Filters that learn",
+    "skill": "Convolutional neural networks",
+    "type": "mc",
+    "prompt": "In a convolutional neural network (CNN) used for image classification, what do the filters do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They apply fixed visual effects chosen by a designer, such as sepia or blur"
+      },
+      {
+        "id": "b",
+        "text": "They compress the image file so it uploads faster"
+      },
+      {
+        "id": "c",
+        "text": "They extract numeric feature maps from the image, and their weights are adjusted during training to improve predictions"
+      },
+      {
+        "id": "d",
+        "text": "They delete pixels that the model does not recognise"
+      }
+    ],
+    "answer": "c",
+    "explanation": "CNN filter kernels start with random weights. Training compares predictions with known labels and adjusts the weights so the extracted features become useful. The feature maps are flattened and passed to a fully connected network that outputs a probability for each class.",
+    "learn": {
+      "title": "Convolutional neural networks",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-computer-vision/4-computer-vision-models"
+    },
+    "flavor": "An old scrying lens, ground by trial and error until it sees what matters.",
+    "technical": false
+  },
+  {
+    "id": "ai-28",
+    "title": "Patches with context",
+    "skill": "Vision transformers and multimodal models",
+    "type": "mc",
+    "prompt": "Which description best matches a vision transformer (ViT)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A model that splits an image into patches and uses attention to create contextual embeddings for them"
+      },
+      {
+        "id": "b",
+        "text": "An image editor that applies filters to change how a picture looks"
+      },
+      {
+        "id": "c",
+        "text": "An agent that converts a language model into a speech model"
+      },
+      {
+        "id": "d",
+        "text": "An OCR engine that only reads printed text"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Vision transformers apply the transformer idea from language to images. Patches play the role of tokens, and attention relates them to each other. Combining image and language embeddings is what lets multimodal models describe pictures or answer questions about them.",
+    "learn": {
+      "title": "Vision transformers and multimodal models",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-computer-vision/5-modern-vision-models"
+    },
+    "flavor": "",
+    "technical": false
+  },
+  {
+    "id": "ai-29",
+    "title": "Listening, step by step",
+    "skill": "Speech recognition",
+    "type": "rank",
+    "prompt": "Put these stages of a speech recognition pipeline in order.",
+    "options": [
+      {
+        "id": "cap",
+        "text": "Capture audio and convert the analogue signal to digital"
+      },
+      {
+        "id": "feat",
+        "text": "Pre-process: extract features such as MFCCs from the waveform"
+      },
+      {
+        "id": "ac",
+        "text": "Acoustic modelling: recognise phonemes"
+      },
+      {
+        "id": "lm",
+        "text": "Language modelling and decoding: choose the most likely word sequence"
+      },
+      {
+        "id": "post",
+        "text": "Post-process: add punctuation, capitalisation, and number formatting"
+      }
+    ],
+    "answer": [
+      "cap",
+      "feat",
+      "ac",
+      "lm",
+      "post"
+    ],
+    "explanation": "Speech recognition turns sound into features, features into phonemes, and phonemes into likely words using a language model and decoding such as beam search. Post-processing makes the transcript readable and can flag low-confidence words for review.",
+    "learn": {
+      "title": "Speech recognition concepts",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-ai-speech/3-speech-recognition"
+    },
+    "flavor": "",
+    "technical": false
+  },
+  {
+    "id": "ai-30",
+    "title": "Cutting the scroll",
+    "skill": "Retrieval-augmented generation (RAG)",
+    "type": "mc",
+    "prompt": "Why are long documents usually split into chunks before they are indexed for RAG?",
+    "options": [
+      {
+        "id": "a",
+        "text": "So each chunk can be used to train its own language model"
+      },
+      {
+        "id": "b",
+        "text": "So the solution can retrieve focused passages that fit efficiently into a prompt"
+      },
+      {
+        "id": "c",
+        "text": "So the original documents can be deleted afterwards"
+      },
+      {
+        "id": "d",
+        "text": "So the model no longer needs a system prompt"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Chunking is a trade-off. Chunks that are too large waste context and add noise, and chunks that are too small lose the headings or definitions needed to understand them. Slight overlaps keep context at boundaries. Each chunk is then embedded and indexed.",
+    "learn": {
+      "title": "Prepare data for retrieval",
+      "url": "https://learn.microsoft.com/en-us/training/modules/rag-fundamentals/3-prepare-data"
+    },
+    "flavor": "",
+    "technical": false
+  },
+  {
+    "id": "ai-31",
+    "title": "Same meaning, different words",
+    "skill": "Retrieval-augmented generation (RAG)",
+    "type": "mc",
+    "prompt": "A user asks about 'business trip expenses'. The relevant passage is titled 'company travel costs'. Which retrieval approach is most likely to find it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An exact file-name match"
+      },
+      {
+        "id": "b",
+        "text": "Random document selection"
+      },
+      {
+        "id": "c",
+        "text": "Semantic vector search over embeddings"
+      },
+      {
+        "id": "d",
+        "text": "Sorting documents alphabetically"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Embeddings place passages with similar meaning close together, so vector search can match them even when the words differ. Many solutions combine keyword and vector search (hybrid search) to get the strengths of both.",
+    "learn": {
+      "title": "Prepare data for retrieval",
+      "url": "https://learn.microsoft.com/en-us/training/modules/rag-fundamentals/3-prepare-data"
+    },
+    "flavor": "",
+    "technical": false
+  },
+  {
+    "id": "ai-32",
+    "title": "A party of specialists",
+    "skill": "Agentic AI",
+    "type": "mc",
+    "prompt": "What is a multi-agent system?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Several agents, each with its own specialty, that collaborate, for example one gathers data, another analyses it, and a third acts"
+      },
+      {
+        "id": "b",
+        "text": "One agent that runs on several virtual machines for redundancy"
+      },
+      {
+        "id": "c",
+        "text": "A chat app with several human operators"
+      },
+      {
+        "id": "d",
+        "text": "A model that has been fine-tuned more than once"
+      }
+    ],
+    "answer": "a",
+    "explanation": "An agent combines a model, instructions, and tools. In a multi-agent system, specialised agents coordinate, often by prompting each other, to complete work that would be harder for one general agent.",
+    "learn": {
+      "title": "AI agents",
+      "url": "https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/7-agents"
+    },
+    "flavor": "",
+    "technical": false
+  },
+  {
+    "id": "ai-33",
+    "title": "Remembering the conversation",
+    "skill": "Prompts and context windows",
+    "type": "tf",
+    "prompt": "Generative AI chat apps usually keep track of earlier prompts and responses and include them, or a summary of them, in later prompts, so a follow-up question is understood in context.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "answer": "true",
+    "explanation": "Models do not remember earlier turns by themselves. The app sends conversation history with each new prompt. That history uses up context-window space, which is why apps often summarise it.",
+    "learn": {
+      "title": "Prompts",
+      "url": "https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/6-writing-prompts"
+    },
+    "flavor": "",
+    "technical": false
+  },
+  {
+    "id": "ai-34",
+    "title": "Reading the picture of a page",
+    "skill": "Information extraction",
+    "type": "mc",
+    "prompt": "In an information-extraction solution, what is optical character recognition (OCR) used for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Copying cloud data to a local device for processing"
+      },
+      {
+        "id": "b",
+        "text": "Converting images of text into machine-readable text"
+      },
+      {
+        "id": "c",
+        "text": "Turning JSON data into images"
+      },
+      {
+        "id": "d",
+        "text": "Translating speech into another language"
+      }
+    ],
+    "answer": "b",
+    "explanation": "OCR is the first step for scanned documents and photos: acquire the image, enhance it, detect text regions, and recognise characters. Field extraction and mapping then turn that text into labelled values.",
+    "learn": {
+      "title": "Optical character recognition (OCR)",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-information-extraction/3-vision-extraction"
     },
     "flavor": "",
     "technical": false

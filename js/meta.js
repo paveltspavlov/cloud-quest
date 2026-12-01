@@ -27,9 +27,9 @@ window.CloudQuestData.meta = {
       "name": "The Azure Citadel",
       "short": "Azure Citadel",
       "exam": "AZ-900",
-      "examNote": "Skills measured as of 20 July 2026",
+      "examNote": "Skills measured as of 20 July 2026; Learn paths re-checked 1 December 2026",
       "tagline": "Microsoft Azure Fundamentals (AZ-900)",
-      "blurb": "Azure architecture, services, management, and governance — aligned to the official AZ-900 study guide updated 20 July 2026. Original practice encounters, not exam dumps.",
+      "blurb": "Cloud concepts, Azure architecture and services, and management and governance — aligned to the AZ-900 study guide (skills as of 20 July 2026) and the current Microsoft Learn paths, re-checked 1 December 2026. Original practice encounters, not exam dumps.",
       "lore": "A blue-stoned keep whose halls are labelled with current service names. Entra, not the old directory title; Defender for Cloud, not a retired shield.",
       "accent": "azure",
       "guide": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900"
@@ -39,9 +39,9 @@ window.CloudQuestData.meta = {
       "name": "The Foundry of Minds",
       "short": "Foundry of Minds",
       "exam": "AI-901",
-      "examNote": "Skills measured as of 15 April 2026. AI-901 replaced AI-900.",
+      "examNote": "Skills measured as of 15 April 2026; Learn paths re-checked 1 December 2026. AI-901 replaced AI-900.",
       "tagline": "Microsoft Azure AI Fundamentals (AI-901)",
-      "blurb": "Responsible AI, model choices, and building beginner-friendly solutions with Microsoft Foundry and Foundry Tools. Implementation encounters stay conceptual; steps that are more technical are marked.",
+      "blurb": "Responsible AI, model choices, and building beginner-friendly solutions with Microsoft Foundry: models and agents, Azure Language, Azure Speech and Voice Live, vision and image generation, Content Understanding, Foundry IQ, and voice agents. Steps that are more technical are marked.",
       "lore": "A workshop of models and tools. The signs still saying 'AI-900' are out of date — the work here follows the AI-901 study guide.",
       "accent": "foundry",
       "guide": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-901"
