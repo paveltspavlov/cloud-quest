@@ -1,5 +1,5 @@
 # General cloud theory encounters — original practice text.
-from learn import CLOUD_COMPUTE, CLOUD_BENEFITS, CLOUD_TYPES
+from learn import CLOUD_COMPUTE, CLOUD_BENEFITS, CLOUD_TYPES, U_MODELS, U_SUSTAIN
 
 def o(*pairs):
     return [{"id": k, "text": v} for k, v in pairs]
@@ -398,5 +398,42 @@ ENCOUNTERS = [
         answer="b",
         explanation="Cloud is a set of tools, not a guarantee. You can often improve availability and avoid buying spare hardware you rarely use, but a mis-sized or forgotten resource can cost more than you expect, and no provider is immune to incidents. Read the SLA, watch actual spend, and design for failure.",
         learn=CLOUD_BENEFITS,
+    ),
+]
+
+# Added 1 December 2026 from the current "Describe cloud concepts" Learn path.
+ENCOUNTERS += [
+    q(
+        id="cloud-25",
+        title="More than one landlord",
+        skill="Define cloud models",
+        type="mc",
+        flavor="Some caravans trade with two kingdoms at once. The bookkeeping is the hard part.",
+        prompt="A company runs its website on one public cloud provider and its analytics on another. Which cloud model describes this?",
+        options=o(
+            ("a", "Private cloud"),
+            ("b", "Hybrid cloud"),
+            ("c", "Multicloud"),
+            ("d", "On-premises"),
+        ),
+        answer="c",
+        explanation="Multicloud means using more than one public cloud provider, for example to use different features or during a migration. Hybrid cloud combines private and public infrastructure. Tools such as Azure Arc can help manage public, private, hybrid, and multicloud environments together.",
+        learn=U_MODELS,
+    ),
+    q(
+        id="cloud-26",
+        title="Leave no lantern burning",
+        skill="Describe sustainability considerations in the cloud",
+        type="scenario",
+        prompt="A development environment is used only during business hours but runs all week. Which change best supports both sustainability and cost goals?",
+        options=o(
+            ("a", "Move it to larger VMs so jobs finish sooner"),
+            ("b", "Automatically shut it down overnight and at weekends"),
+            ("c", "Duplicate it in a second region for safety"),
+            ("d", "Leave it running so it starts faster on Monday"),
+        ),
+        answer="b",
+        explanation="Cloud scale can improve utilisation, but only if teams match resources to demand. Shutting down unused resources, scaling down when demand drops, right-sizing, and monitoring usage reduce both waste and cost.",
+        learn=U_SUSTAIN,
     ),
 ]

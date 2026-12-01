@@ -1,5 +1,8 @@
 # General AI theory encounters — original practice text.
-from learn import AI_INTRO, AI_GEN, AI_NLP, AI_SPEECH, AI_VISION, AI_EXTRACT, AI_RAG, RESPONSIBLE
+from learn import (
+    AI_INTRO, AI_GEN, AI_NLP, AI_SPEECH, AI_VISION, AI_EXTRACT, AI_RAG,
+    U_RAI, U_CNN, U_VIT, U_SPEECH_REC, U_RAG_PREP, U_AGENTS, U_PROMPTS, U_OCR,
+)
 
 def o(*pairs):
     return [{"id": k, "text": v} for k, v in pairs]
@@ -258,7 +261,7 @@ ENCOUNTERS = [
         },
         answer={"fair": "r4", "rel": "r6", "priv": "r5", "inc": "r2", "trans": "r1", "acc": "r3"},
         explanation="Microsoft describes six responsible AI principles: fairness, reliability and safety, privacy and security, inclusiveness, transparency, and accountability. They are a lens for design and review, not a badge you can stamp on an app without evidence. You still need tests, documentation, and a named owner.",
-        learn=RESPONSIBLE,
+        learn=U_RAI,
     ),
     q(
         id="ai-15",
@@ -274,7 +277,7 @@ ENCOUNTERS = [
         ),
         answer="a",
         explanation="Fairness asks whether a system treats people justly. A model that mirrors a narrow past will often repeat that narrowness. High confidence is not proof of a fair process. Measure outcomes, fix data and design problems, and keep a human decision in the loop for high-stakes uses.",
-        learn=RESPONSIBLE,
+        learn=U_RAI,
     ),
     q(
         id="ai-16",
@@ -290,7 +293,7 @@ ENCOUNTERS = [
         ),
         answer="b",
         explanation="Prompts and uploads can be stored, logged, or used to improve a service, depending on the tool and its terms. Treat anything you type as data you are sharing. Work and personal secrets do not belong in an unapproved public tool. This is a privacy and security issue, not just etiquette.",
-        learn=RESPONSIBLE,
+        learn=U_RAI,
     ),
     q(
         id="ai-17",
@@ -301,7 +304,7 @@ ENCOUNTERS = [
         options=o(("true", "True"), ("false", "False")),
         answer="true",
         explanation="Transparency means people are not tricked into thinking a system is a human, and that you can explain what it does, what it cannot do, and what data it uses. You do not need to recite the whole training method, but you do need an honest, understandable account.",
-        learn=RESPONSIBLE,
+        learn=U_RAI,
     ),
     q(
         id="ai-18",
@@ -317,7 +320,7 @@ ENCOUNTERS = [
         ),
         answer="b",
         explanation="Accountability stays with the people and institutions that deploy the system. A model is a tool. If you use it in a process that affects someone, you need a review path, a record of how it was used, and a person who can correct harm.",
-        learn=RESPONSIBLE,
+        learn=U_RAI,
     ),
     q(
         id="ai-19",
@@ -333,7 +336,7 @@ ENCOUNTERS = [
         ),
         answer="b",
         explanation="Reliability and safety mean the system should do what you intend and fail in a way that does not cause harm. Invented medical doses are a serious failure. Confidence is not a fix. Limit the scope, add checks, or choose a different process.",
-        learn=RESPONSIBLE,
+        learn=U_RAI,
     ),
     q(
         id="ai-20",
@@ -349,7 +352,7 @@ ENCOUNTERS = [
         ),
         answer="b",
         explanation="Inclusiveness means people are not shut out because of language, disability, or context. That can include multiple languages, captions, alternatives to voice-only interfaces, and test data that is not limited to one group. Convenience in the lab is not a good enough standard.",
-        learn=RESPONSIBLE,
+        learn=U_RAI,
     ),
     q(
         id="ai-21",
@@ -449,5 +452,134 @@ ENCOUNTERS = [
         answer="true",
         explanation="Multimodal models work across types of content, such as text, images, and audio. That is useful when a user holds up a photo and asks a question about it. The same caution still applies: a fluent caption can be wrong, so check results when they matter.",
         learn=AI_VISION,
+    ),
+]
+
+# Added 1 December 2026 from the current "AI concepts for developers and technology professionals" Learn path.
+ENCOUNTERS += [
+    q(
+        id="ai-27",
+        title="Filters that learn",
+        skill="Convolutional neural networks",
+        type="mc",
+        flavor="An old scrying lens, ground by trial and error until it sees what matters.",
+        prompt="In a convolutional neural network (CNN) used for image classification, what do the filters do?",
+        options=o(
+            ("a", "They apply fixed visual effects chosen by a designer, such as sepia or blur"),
+            ("b", "They compress the image file so it uploads faster"),
+            ("c", "They extract numeric feature maps from the image, and their weights are adjusted during training to improve predictions"),
+            ("d", "They delete pixels that the model does not recognise"),
+        ),
+        answer="c",
+        explanation="CNN filter kernels start with random weights. Training compares predictions with known labels and adjusts the weights so the extracted features become useful. The feature maps are flattened and passed to a fully connected network that outputs a probability for each class.",
+        learn=U_CNN,
+    ),
+    q(
+        id="ai-28",
+        title="Patches with context",
+        skill="Vision transformers and multimodal models",
+        type="mc",
+        prompt="Which description best matches a vision transformer (ViT)?",
+        options=o(
+            ("a", "A model that splits an image into patches and uses attention to create contextual embeddings for them"),
+            ("b", "An image editor that applies filters to change how a picture looks"),
+            ("c", "An agent that converts a language model into a speech model"),
+            ("d", "An OCR engine that only reads printed text"),
+        ),
+        answer="a",
+        explanation="Vision transformers apply the transformer idea from language to images. Patches play the role of tokens, and attention relates them to each other. Combining image and language embeddings is what lets multimodal models describe pictures or answer questions about them.",
+        learn=U_VIT,
+    ),
+    q(
+        id="ai-29",
+        title="Listening, step by step",
+        skill="Speech recognition",
+        type="rank",
+        prompt="Put these stages of a speech recognition pipeline in order.",
+        options=o(
+            ("cap", "Capture audio and convert the analogue signal to digital"),
+            ("feat", "Pre-process: extract features such as MFCCs from the waveform"),
+            ("ac", "Acoustic modelling: recognise phonemes"),
+            ("lm", "Language modelling and decoding: choose the most likely word sequence"),
+            ("post", "Post-process: add punctuation, capitalisation, and number formatting"),
+        ),
+        answer=["cap", "feat", "ac", "lm", "post"],
+        explanation="Speech recognition turns sound into features, features into phonemes, and phonemes into likely words using a language model and decoding such as beam search. Post-processing makes the transcript readable and can flag low-confidence words for review.",
+        learn=U_SPEECH_REC,
+    ),
+    q(
+        id="ai-30",
+        title="Cutting the scroll",
+        skill="Retrieval-augmented generation (RAG)",
+        type="mc",
+        prompt="Why are long documents usually split into chunks before they are indexed for RAG?",
+        options=o(
+            ("a", "So each chunk can be used to train its own language model"),
+            ("b", "So the solution can retrieve focused passages that fit efficiently into a prompt"),
+            ("c", "So the original documents can be deleted afterwards"),
+            ("d", "So the model no longer needs a system prompt"),
+        ),
+        answer="b",
+        explanation="Chunking is a trade-off. Chunks that are too large waste context and add noise, and chunks that are too small lose the headings or definitions needed to understand them. Slight overlaps keep context at boundaries. Each chunk is then embedded and indexed.",
+        learn=U_RAG_PREP,
+    ),
+    q(
+        id="ai-31",
+        title="Same meaning, different words",
+        skill="Retrieval-augmented generation (RAG)",
+        type="mc",
+        prompt="A user asks about 'business trip expenses'. The relevant passage is titled 'company travel costs'. Which retrieval approach is most likely to find it?",
+        options=o(
+            ("a", "An exact file-name match"),
+            ("b", "Random document selection"),
+            ("c", "Semantic vector search over embeddings"),
+            ("d", "Sorting documents alphabetically"),
+        ),
+        answer="c",
+        explanation="Embeddings place passages with similar meaning close together, so vector search can match them even when the words differ. Many solutions combine keyword and vector search (hybrid search) to get the strengths of both.",
+        learn=U_RAG_PREP,
+    ),
+    q(
+        id="ai-32",
+        title="A party of specialists",
+        skill="Agentic AI",
+        type="mc",
+        prompt="What is a multi-agent system?",
+        options=o(
+            ("a", "Several agents, each with its own specialty, that collaborate, for example one gathers data, another analyses it, and a third acts"),
+            ("b", "One agent that runs on several virtual machines for redundancy"),
+            ("c", "A chat app with several human operators"),
+            ("d", "A model that has been fine-tuned more than once"),
+        ),
+        answer="a",
+        explanation="An agent combines a model, instructions, and tools. In a multi-agent system, specialised agents coordinate, often by prompting each other, to complete work that would be harder for one general agent.",
+        learn=U_AGENTS,
+    ),
+    q(
+        id="ai-33",
+        title="Remembering the conversation",
+        skill="Prompts and context windows",
+        type="tf",
+        prompt="Generative AI chat apps usually keep track of earlier prompts and responses and include them, or a summary of them, in later prompts, so a follow-up question is understood in context.",
+        options=o(("true", "True"), ("false", "False")),
+        answer="true",
+        explanation="Models do not remember earlier turns by themselves. The app sends conversation history with each new prompt. That history uses up context-window space, which is why apps often summarise it.",
+        learn=U_PROMPTS,
+    ),
+    q(
+        id="ai-34",
+        title="Reading the picture of a page",
+        skill="Information extraction",
+        type="mc",
+        prompt="In an information-extraction solution, what is optical character recognition (OCR) used for?",
+        options=o(
+            ("a", "Copying cloud data to a local device for processing"),
+            ("b", "Converting images of text into machine-readable text"),
+            ("c", "Turning JSON data into images"),
+            ("d", "Translating speech into another language"),
+        ),
+        answer="b",
+        explanation="OCR is the first step for scanned documents and photos: acquire the image, enhance it, detect text regions, and recognise characters. Field extraction and mapping then turn that text into labelled values.",
+        learn=U_OCR,
     ),
 ]

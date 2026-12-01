@@ -40,9 +40,9 @@ REALMS = {
         "name": "The Azure Citadel",
         "short": "Azure Citadel",
         "exam": "AZ-900",
-        "examNote": "Skills measured as of 20 July 2026",
+        "examNote": "Skills measured as of 20 July 2026; Learn paths re-checked 1 December 2026",
         "tagline": "Microsoft Azure Fundamentals (AZ-900)",
-        "blurb": "Azure architecture, services, management, and governance — aligned to the official AZ-900 study guide updated 20 July 2026. Original practice encounters, not exam dumps.",
+        "blurb": "Cloud concepts, Azure architecture and services, and management and governance — aligned to the AZ-900 study guide (skills as of 20 July 2026) and the current Microsoft Learn paths, re-checked 1 December 2026. Original practice encounters, not exam dumps.",
         "lore": "A blue-stoned keep whose halls are labelled with current service names. Entra, not the old directory title; Defender for Cloud, not a retired shield.",
         "accent": "azure",
         "guide": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
@@ -52,9 +52,9 @@ REALMS = {
         "name": "The Foundry of Minds",
         "short": "Foundry of Minds",
         "exam": "AI-901",
-        "examNote": "Skills measured as of 15 April 2026. AI-901 replaced AI-900.",
+        "examNote": "Skills measured as of 15 April 2026; Learn paths re-checked 1 December 2026. AI-901 replaced AI-900.",
         "tagline": "Microsoft Azure AI Fundamentals (AI-901)",
-        "blurb": "Responsible AI, model choices, and building beginner-friendly solutions with Microsoft Foundry and Foundry Tools. Implementation encounters stay conceptual; steps that are more technical are marked.",
+        "blurb": "Responsible AI, model choices, and building beginner-friendly solutions with Microsoft Foundry: models and agents, Azure Language, Azure Speech and Voice Live, vision and image generation, Content Understanding, Foundry IQ, and voice agents. Steps that are more technical are marked.",
         "lore": "A workshop of models and tools. The signs still saying 'AI-900' are out of date — the work here follows the AI-901 study guide.",
         "accent": "foundry",
         "guide": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-901",
@@ -158,6 +158,25 @@ def validate(realm_id, items):
     return len(items)
 
 
+def lint(realm_id, items):
+    """Soft quality checks (warnings only): answer-position spread and 'longest option' bias."""
+    from collections import Counter
+    pos = Counter()
+    longest = 0
+    single = 0
+    for e in items:
+        if e["type"] in {"mc", "scenario"}:
+            single += 1
+            ids = [o["id"] for o in e["options"]]
+            pos[ids.index(e["answer"])] += 1
+            lens = sorted(((len(o["text"]), o["id"]) for o in e["options"]), reverse=True)
+            if lens[0][1] == e["answer"] and lens[0][0] > 1.5 * lens[1][0]:
+                longest += 1
+    if single:
+        spread = ", ".join(f"{'abcdef'[k]}={v}" for k, v in sorted(pos.items()))
+        print(f"lint {realm_id}: single-answer positions {spread}; correct option much longer than others in {longest}/{single}")
+
+
 def to_public(e):
     out = {
         "id": e["id"],
@@ -180,6 +199,7 @@ def main():
     counts = {}
     for rid, items in PACKS.items():
         n = validate(rid, items)
+        lint(rid, items)
         counts[rid] = n
         payload = [to_public(e) for e in items]
         path = OUT / f"encounters-{rid}.js"
