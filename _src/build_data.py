@@ -13,6 +13,18 @@ from encounters_cloud import ENCOUNTERS as CLOUD
 from encounters_ai import ENCOUNTERS as AI
 from encounters_az900 import ENCOUNTERS as AZ
 from encounters_ai901 import ENCOUNTERS as FY
+# Expansion packs (1 December 2026): new items live in their own files, appended here.
+from expand_cloud import NEW as CLOUD_NEW
+from expand_ai import NEW as AI_NEW
+from expand_az900 import NEW as AZ_NEW
+from expand_ai901 import NEW as FY_NEW
+from sections import SECTIONS, section_of
+from concepts import CONCEPTS
+
+CLOUD = CLOUD + CLOUD_NEW
+AI = AI + AI_NEW
+AZ = AZ + AZ_NEW
+FY = FY + FY_NEW
 
 REALMS = {
     "cloud": {
@@ -190,17 +202,57 @@ def to_public(e):
         "learn": e["learn"],
         "flavor": e.get("flavor") or "",
         "technical": bool(e.get("technical")),
+        "section": e["section"],
     }
     return out
+
+
+def assign_sections(rid, items):
+    """Tag each encounter with its section and order the realm by section (stable inside a section)."""
+    order = {s["id"]: i for i, s in enumerate(SECTIONS[rid])}
+    for e in items:
+        sid = section_of(rid, e["skill"])
+        if sid not in order:
+            fail(f"{rid} {e['id']} skill has no section: {e['skill']}")
+        e["section"] = sid
+    return sorted(items, key=lambda e: order[e["section"]])
+
+
+def validate_concepts(section_counts):
+    for rid, secs in SECTIONS.items():
+        c = CONCEPTS.get(rid)
+        if not c or not c.get("overview"):
+            fail(f"concepts: {rid} has no overview")
+        for key in ("title", "summary", "learn"):
+            if not c["overview"].get(key):
+                fail(f"concepts: {rid} overview missing {key}")
+        for s in secs:
+            sc = c["sections"].get(s["id"])
+            if not sc or not sc.get("summary") or not sc.get("topics"):
+                fail(f"concepts: {rid}/{s['id']} missing summary or topics")
+            for t in sc["topics"]:
+                for key in ("title", "points", "learn"):
+                    if not t.get(key):
+                        fail(f"concepts: {rid}/{s['id']} topic missing {key}: {t.get('title')}")
+                if not str(t["learn"]["url"]).startswith("https://learn.microsoft.com/"):
+                    fail(f"concepts: {rid}/{s['id']} non-Learn URL {t['learn']['url']}")
+        extra = set(c["sections"]) - {s["id"] for s in secs}
+        if extra:
+            fail(f"concepts: {rid} has unknown sections {extra}")
 
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     counts = {}
+    section_counts = {}
+    for rid in list(PACKS):
+        PACKS[rid] = assign_sections(rid, PACKS[rid])
     for rid, items in PACKS.items():
         n = validate(rid, items)
         lint(rid, items)
         counts[rid] = n
+        from collections import Counter
+        section_counts[rid] = dict(Counter(e["section"] for e in items))
         payload = [to_public(e) for e in items]
         path = OUT / f"encounters-{rid}.js"
         body = (
@@ -211,6 +263,18 @@ def main():
         )
         path.write_text(body, encoding="utf-8")
         print(f"wrote {path.name}: {n} encounters")
+
+    validate_concepts(section_counts)
+    for rid, r in REALMS.items():
+        r["sections"] = [dict(s, count=section_counts[rid].get(s["id"], 0)) for s in SECTIONS[rid]]
+    path = OUT / "concepts.js"
+    path.write_text(
+        "/* Generated from _src/concepts.py — original study notes; edit the Python source and run _src/build_data.py */\n"
+        "window.CloudQuestData = window.CloudQuestData || {};\n"
+        f"window.CloudQuestData.concepts = {json.dumps(CONCEPTS, ensure_ascii=False, indent=2)};\n",
+        encoding="utf-8",
+    )
+    print("wrote concepts.js:", {k: sum(len(v["topics"]) for v in c["sections"].values()) for k, c in CONCEPTS.items()}, "topics")
 
     meta = {
         "realms": [REALMS[k] for k in ("cloud", "ai", "az900", "ai901")],
@@ -228,6 +292,7 @@ def main():
     )
     print("wrote meta.js")
     print("COUNTS", counts, "TOTAL", sum(counts.values()))
+    print("SECTIONS", section_counts)
 
 
 if __name__ == "__main__":

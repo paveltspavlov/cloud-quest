@@ -158,3 +158,13 @@ U_FY_IQAGENT = U("get-started-foundry-iq", "4-connect-agents", "Connect an agent
 U_FY_VOICE_CREATE = U("get-started-foundry-voice-agents", "2-explore-create-voice-agent", "Explore and create a voice agent")
 U_FY_VOICE_CONFIG = U("get-started-foundry-voice-agents", "3-configure-voice-agent", "Configure a voice agent for a scenario")
 U_FY_VOICE_TEST = U("get-started-foundry-voice-agents", "4-test-improve-voice-agent", "Test and improve a voice agent")
+
+# Added 1 December 2026 (Learn expansion; unit pages re-fetched live, HTTP 200)
+U_WHATCLOUD = U("describe-cloud-compute", "3-what-cloud-compute", "What is cloud computing")
+U_AZ_WHAT = U("describe-core-architectural-components-of-azure", "2-what-microsoft-azure", "What is Microsoft Azure")
+U_AZ_ACCOUNTS = U("describe-core-architectural-components-of-azure", "3-get-started-azure-accounts", "Get started with Azure accounts")
+U_AI_CV_W = U("get-started-ai-fundamentals", "3-computer-vision", "Introduction to AI concepts: Computer vision")
+U_AI_SPEECH_W = U("get-started-ai-fundamentals", "4-speech", "Introduction to AI concepts: Speech")
+U_AI_NLP_W = U("get-started-ai-fundamentals", "5-natural-language-processing", "Introduction to AI concepts: Text and natural language")
+U_AI_IE_W = U("get-started-ai-fundamentals", "6-extract-insights", "Introduction to AI concepts: Information extraction")
+U_FY_WHATAZURE = U("get-started-with-ai-in-azure", "2-what-is-azure", "Understand Azure")
