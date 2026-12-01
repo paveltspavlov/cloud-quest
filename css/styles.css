@@ -818,3 +818,41 @@ h3 { font-size: 1.15rem; }
 }
 .match-bank { overflow: hidden; }
 .card { overflow-x: clip; }
+
+/* Codex (study notes) and sectioned realm lists — added 1 December 2026 */
+.section-block { margin-top: 1.6rem; }
+.section-head { margin-bottom: 0.6rem; }
+.section-head h2 { margin: 0 0 0.15rem; font-size: 1.2rem; }
+.section-head p { margin: 0 0 0.2rem; }
+.section-head a { color: var(--link); }
+.codex-grid { display: grid; gap: 0.9rem; margin: 1.2rem 0; }
+@media (min-width: 700px) { .codex-grid { grid-template-columns: 1fr 1fr; } }
+.codex-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: var(--card);
+  border: 2px solid var(--card-edge);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+  box-shadow: var(--shadow);
+  min-height: 44px;
+}
+.codex-card:hover, .codex-card:focus-visible { border-color: var(--gold); }
+.codex-card h2 { margin: 0 0 0.35rem; font-size: 1.15rem; }
+.codex-card p { margin: 0 0 0.35rem; }
+.codex-card.accent-sky { border-top: 5px solid var(--sky); }
+.codex-card.accent-grove { border-top: 5px solid var(--grove); }
+.codex-card.accent-azure { border-top: 5px solid var(--azure); }
+.codex-card.accent-foundry { border-top: 5px solid var(--foundry); }
+.codex-topic { margin: 0.9rem 0; }
+.codex-topic h2 { margin: 0 0 0.5rem; font-size: 1.12rem; }
+.codex-topic ul, .codex-tips { margin: 0 0 0.6rem; padding-left: 1.2rem; }
+.codex-topic li, .codex-tips li { margin: 0.3rem 0; line-height: 1.5; }
+.codex a, .codex-hint a { color: var(--link); overflow-wrap: anywhere; }
+.codex .codex-card { color: inherit; }
+.codex-hint { margin-top: 0.8rem; }
+@media (max-width: 640px) {
+  .codex-topic { padding: 0.9rem 0.85rem; }
+  .codex-topic ul, .codex-tips { padding-left: 1rem; }
+}
